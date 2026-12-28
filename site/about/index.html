@@ -55,6 +55,13 @@ section.blk{padding:clamp(26px,4vh,40px) 0;border-top:1px solid var(--line)}
 .val svg{color:var(--mag)}
 .val h3{font-size:20px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin:12px 0 6px}
 .val p{margin:0;color:var(--mut);font-size:15px}
+.stance{position:relative;margin-top:22px;padding:24px 26px 24px 30px;border-radius:18px;border:1px solid rgba(var(--glow),.35);overflow:hidden;
+  background:linear-gradient(120deg,rgba(var(--glow),.10),var(--soft) 60%);box-shadow:0 0 40px rgba(var(--glow),.08)}
+.stance::before{content:'';position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--mag);box-shadow:0 0 18px rgba(var(--glow),.6)}
+.stance .sk{font:600 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mag);margin:0}
+.stance h3{font-size:clamp(22px,2.6vw,30px);font-weight:700;letter-spacing:.02em;margin:6px 0 8px}
+.stance p{margin:0;max-width:70ch}
+.stance ul{margin:12px 0 0;padding-left:1.2em;display:grid;gap:5px;color:var(--mut);max-width:70ch}
 .nums{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .nums span{font:500 15px var(--mono);padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--soft)}
 .nums b{color:var(--mag);font-weight:600;font-size:18px}
@@ -166,6 +173,17 @@ section.blk{padding:clamp(26px,4vh,40px) 0;border-top:1px solid var(--line)}
           <h3>Open</h3>
           <p>Free to use, with no paywall, no ads and no account. It also works offline once installed.</p>
         </div>
+      </div>
+      <div class="stance" role="note" aria-labelledby="h-stance">
+        <p class="sk">Our stance</p>
+        <h3 id="h-stance">Academic learning is not for sale</h3>
+        <p>We are against the monetization and privatization of academic learning. Knowledge of science, built over generations and largely with public resources, should be open to everyone, not locked behind paywalls, subscriptions or expensive courses.</p>
+        <ul>
+          <li>Every course on Isocentre is and will remain free.</li>
+          <li>No paid tiers, no premium content and no sign-up walls.</li>
+          <li>No advertising, and no collecting or selling of personal data.</li>
+          <li>Voluntary support only covers hosting and our time. It never buys access.</li>
+        </ul>
       </div>
     </section>
 
