@@ -50,12 +50,12 @@ section.blk{padding:clamp(26px,4vh,40px) 0;border-top:1px solid var(--line)}
 .avatar{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font:700 26px var(--head);letter-spacing:.04em;color:var(--mag-ink);background:var(--mag);box-shadow:0 0 0 6px rgba(var(--glow),.15),0 0 40px rgba(var(--glow),.25)}
 .person .role{margin-top:4px!important}.person h3{font-size:22px;font-weight:700;letter-spacing:.02em}
 .person .role{font:500 14px var(--mono);color:var(--mut);margin:4px 0 0;letter-spacing:.04em}
-.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
 .val{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--soft)}
 .val svg{color:var(--mag)}
 .val h3{font-size:20px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin:12px 0 6px}
 .val p{margin:0;color:var(--mut);font-size:15px}
-.stance{position:relative;margin-top:18px;padding:24px 26px 24px 30px;border-radius:18px;border:1px solid rgba(var(--glow),.35);overflow:hidden;
+.stance{position:relative;margin:0 0 clamp(26px,4vh,40px);padding:24px 26px 24px 30px;border-radius:18px;border:1px solid rgba(var(--glow),.35);overflow:hidden;
   background:linear-gradient(120deg,rgba(var(--glow),.10),var(--soft) 60%);box-shadow:0 0 40px rgba(var(--glow),.08)}
 .stance::before{content:'';position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--mag);box-shadow:0 0 18px rgba(var(--glow),.6)}
 .stance .sk{font:600 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mag);margin:0}
@@ -121,6 +121,18 @@ section.blk{padding:clamp(26px,4vh,40px) 0;border-top:1px solid var(--line)}
       </svg>
     </section>
 
+    <div class="stance" role="note" aria-labelledby="h-stance">
+      <p class="sk">Our stance</p>
+      <h3 id="h-stance">Academic learning is not for sale</h3>
+      <p>We are against the monetization and privatization of academic learning. Knowledge of science, built over generations and largely with public resources, should be open to everyone, not locked behind paywalls, subscriptions or expensive courses.</p>
+      <ul>
+        <li>Every course on Isocentre is and will remain free.</li>
+        <li>No paid tiers, no premium content and no sign-up walls.</li>
+        <li>No advertising, and no collecting or selling of personal data.</li>
+        <li>Voluntary support only covers hosting and our time. It never buys access.</li>
+      </ul>
+    </div>
+
     <section class="blk" aria-labelledby="h-name">
       <p class="k">The name</p>
       <h2 id="h-name">Where everything meets</h2>
@@ -157,17 +169,6 @@ section.blk{padding:clamp(26px,4vh,40px) 0;border-top:1px solid var(--line)}
     <section class="blk" aria-labelledby="h-vals">
       <p class="k">What we stand for</p>
       <h2 id="h-vals">Independent · Shared · Open</h2>
-      <div class="stance" role="note" aria-labelledby="h-stance">
-        <p class="sk">Our stance</p>
-        <h3 id="h-stance">Academic learning is not for sale</h3>
-        <p>We are against the monetization and privatization of academic learning. Knowledge of science, built over generations and largely with public resources, should be open to everyone, not locked behind paywalls, subscriptions or expensive courses.</p>
-        <ul>
-          <li>Every course on Isocentre is and will remain free.</li>
-          <li>No paid tiers, no premium content and no sign-up walls.</li>
-          <li>No advertising, and no collecting or selling of personal data.</li>
-          <li>Voluntary support only covers hosting and our time. It never buys access.</li>
-        </ul>
-      </div>
       <div class="vals">
         <div class="val">
           <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="15" cy="15" r="3.5" fill="currentColor"/></svg>
