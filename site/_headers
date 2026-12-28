@@ -5,6 +5,7 @@
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+  X-Robots-Tag: noai, noimageai
 
 # The service worker must always be checked for a new version, or updates never reach installed copies.
 /sw.js
