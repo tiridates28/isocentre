@@ -1,0 +1,18 @@
+# Only the website (site/) and the guides go to GitHub.
+
+# Older versions and packages
+/pwa/
+*.zip
+
+# Original single-page course files (superseded by site/radiotherapy/)
+/index.html
+/app.js
+/content.js
+/figs1.js
+/figs2.js
+
+# Local tools and system files
+/.claude/
+Thumbs.db
+Desktop.ini
+.DS_Store

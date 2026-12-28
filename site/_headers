@@ -1,0 +1,19 @@
+# Cloudflare Pages response headers. See https://developers.cloudflare.com/pages/configuration/headers/
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# The service worker must always be checked for a new version, or updates never reach installed copies.
+/sw.js
+  Cache-Control: no-cache
+  Service-Worker-Allowed: /
+
+/manifest.webmanifest
+  Cache-Control: no-cache
+
+# Icons and the share image rarely change.
+/assets/icons/*
+  Cache-Control: public, max-age=604800

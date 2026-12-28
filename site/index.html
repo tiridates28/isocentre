@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cherenkov">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Isocentre: radiation science, learned visually</title>
+<meta name="description" content="Interactive learning for medical physics students. Choose radiotherapy physics or radiobiology.">
+<meta name="author" content="Tunca Cem Yıldırım, Şevin Ulusoy">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Isocentre">
+<meta property="og:title" content="Isocentre: radiation science, learned visually">
+<meta property="og:description" content="Free, interactive courses for medical physics students. Radiotherapy physics with live figures, worked examples and questions. Radiobiology coming soon.">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Once the domain is known, add: og:url, og:image (https://DOMAIN/assets/og-image.png, 1200x630) and a canonical link. -->
+<meta name="theme-color" content="#040812">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Isocentre">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/theme.css">
+<script src="assets/theme.js"></script>
+<style>
+body{min-height:100vh;display:flex;flex-direction:column}
+.stage{position:relative;flex:1;display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
+.stage::before{content:'';position:absolute;inset:0;z-index:-2;background:
+  linear-gradient(var(--grid) 1px,transparent 1px) 0 0/40px 40px,
+  linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/40px 40px}
+#beams{position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
+.intro{padding:clamp(40px,8vh,96px) max(5vw,18px) 10px;max-width:1240px;width:100%;margin:0 auto}
+.kicker{font:500 14px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--mag);margin:0 0 14px;display:flex;align-items:center;gap:10px}
+.kicker::before{content:'';width:34px;height:1px;background:var(--mag)}
+.intro h1{font-size:clamp(46px,9vw,112px);font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:.92;
+  text-shadow:0 0 38px rgba(var(--glow),.35)}
+.intro h1 span{color:var(--mag)}
+.intro p{font-size:clamp(17px,1.6vw,20px);max-width:56ch;color:var(--mut);margin:18px 0 0}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(14px,2vw,24px);padding:clamp(24px,5vh,48px) max(5vw,18px);max-width:1240px;width:100%;margin:0 auto}
+.door{position:relative;display:grid;grid-template-rows:auto 1fr;border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;color:var(--ink);
+  background:color-mix(in srgb,var(--soft) 82%,transparent);backdrop-filter:blur(6px);transition:border-color .2s,box-shadow .2s,transform .2s}
+.door:hover,.door:focus-visible{border-color:rgba(var(--glow),.75);box-shadow:0 0 0 1px rgba(var(--glow),.4),0 24px 60px rgba(var(--glow),.14);transform:translateY(-3px)}
+.door .art{aspect-ratio:16/8;background:var(--hvbg);border-bottom:1px solid var(--line);position:relative}
+.door .art svg{position:absolute;inset:0;width:100%;height:100%}
+.door .txt{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px}
+.door .lab{font:500 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.door h2{font-size:clamp(30px,3.4vw,42px);font-weight:700;letter-spacing:.03em}
+.door p{margin:0;color:var(--mut);max-width:52ch}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.stats span{font:500 14px var(--mono);padding:4px 10px;border-radius:6px;border:1px solid var(--line);background:var(--bg)}
+.stats b{color:var(--mag);font-weight:600}
+.go{margin-top:auto;padding-top:8px;display:inline-flex;align-items:center;gap:10px;font:600 17px var(--head);letter-spacing:.04em;text-transform:uppercase;color:var(--mag)}
+.go svg{transition:transform .2s}.door:hover .go svg{transform:translateX(5px)}
+.door.soon .go{color:var(--mut)}
+.badge{position:absolute;top:14px;right:14px;z-index:2;font:600 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:6px;
+  color:#1a1400;background:repeating-linear-gradient(-45deg,var(--yel) 0 10px,#e0b000 10px 20px)}
+.ftr{padding:20px max(5vw,18px) calc(26px + env(safe-area-inset-bottom));font-size:14px;color:var(--mut);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;max-width:1240px;width:100%;margin:0 auto}
+.ftr span{font-family:var(--mono);font-size:13px}
+.ftr .cred{max-width:62ch}.ftr .cred p{margin:0}.ftr .cred b{color:var(--ink);font-weight:600}
+.ftr .vals{font:600 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mag);margin-bottom:4px!important}
+.ftr .legal{display:flex;flex-direction:column;gap:2px;align-self:flex-end;text-align:right}
+@media(max-width:700px){.ftr .legal{text-align:left;align-self:auto}}
+.intro .tag{font:600 clamp(19px,2vw,24px)/1.3 var(--head);letter-spacing:.03em;color:var(--ink);margin:16px 0 0}
+.intro .tag+p{margin-top:10px}
+/* door art */
+.iso-ring{fill:none;stroke-width:2}
+.pulse{animation:pulse 3.2s ease-in-out infinite;transform-origin:50% 50%;transform-box:fill-box}
+@keyframes pulse{50%{opacity:.55}}
+.spin{animation:spin 40s linear infinite;transform-origin:320px 160px}
+@keyframes spin{to{transform:rotate(360deg)}}
+#install{flex:none;font:600 14px var(--head);letter-spacing:.05em;text-transform:uppercase;color:var(--mag-ink);background:var(--mag);border:0;border-radius:8px;padding:9px 12px;cursor:pointer}
+#install{display:inline-flex;align-items:center;gap:7px;height:40px}
+#install[hidden],#ios-tip[hidden]{display:none!important}
+@media(max-width:560px){#install{width:40px;padding:0;justify-content:center}#install .long{display:none}}
+.support-wrap{padding:0 max(5vw,18px) clamp(28px,5vh,48px);max-width:1240px;width:100%;margin:0 auto}</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./" aria-label="Isocentre home">
+    <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="var(--mag)" stroke-width="1.6"/><g fill="var(--mag)"><path d="M10.5 6.474A11 11 0 0 1 21.5 6.474L18.1 12.363A4.2 4.2 0 0 0 13.9 12.363Z"/><path d="M27 16A11 11 0 0 1 21.5 25.526L18.1 19.637A4.2 4.2 0 0 0 20.2 16Z"/><path d="M10.5 25.526A11 11 0 0 1 5 16L11.8 16A4.2 4.2 0 0 0 13.9 19.637Z"/><circle cx="16" cy="16" r="2.4"/></g></svg>
+    <span>Isocentre</span>
+  </a>
+  <div style="margin-left:auto;display:flex;gap:10px;align-items:center">
+    <a class="lnk" href="about/">About</a>
+    <a class="sup-btn" data-support href="#support" aria-label="Support Isocentre on Buy Me a Coffee"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z M17 10h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 2.5c-.8 1 .8 2 0 3M12 2.5c-.8 1 .8 2 0 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="long">Support</span></a>
+    <button id="install" type="button" hidden aria-label="Install app"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4 6l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="long">Install</span></button>
+    <div data-theme-menu></div>
+  </div>
+</header>
+
+<main class="stage">
+  <canvas id="beams" aria-hidden="true"></canvas>
+  <section class="intro">
+    <p class="kicker">Open access · interactive</p>
+    <h1>Iso<span>centre</span></h1>
+    <p class="tag">Where medical physics and biophysics meet.</p>
+    <p>Radiation science, learned visually, on your own or together in a group. New course sections are being added step by step. Choose one below and get started.</p>
+  </section>
+
+  <nav class="doors" aria-label="Choose a subject">
+    <a class="door" href="radiotherapy/">
+      <div class="art">
+        <svg viewBox="0 0 640 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <radialGradient id="core"><stop offset="0" stop-color="var(--mag)" stop-opacity=".9"/><stop offset=".35" stop-color="var(--mag)" stop-opacity=".35"/><stop offset="1" stop-color="var(--mag)" stop-opacity="0"/></radialGradient>
+            <linearGradient id="bm" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--mag)" stop-opacity="0"/><stop offset="1" stop-color="var(--mag)" stop-opacity=".28"/></linearGradient>
+          </defs>
+          <g class="spin">
+            <polygon points="304,-60 336,-60 330,160 310,160" fill="url(#bm)" transform="rotate(0 320 160)"/>
+            <polygon points="304,-60 336,-60 330,160 310,160" fill="url(#bm)" transform="rotate(72 320 160)"/>
+            <polygon points="304,-60 336,-60 330,160 310,160" fill="url(#bm)" transform="rotate(144 320 160)"/>
+            <polygon points="304,-60 336,-60 330,160 310,160" fill="url(#bm)" transform="rotate(216 320 160)"/>
+            <polygon points="304,-60 336,-60 330,160 310,160" fill="url(#bm)" transform="rotate(288 320 160)"/>
+          </g>
+          <ellipse cx="320" cy="160" rx="150" ry="104" fill="var(--phantom)" opacity=".55" stroke="var(--line)"/>
+          <path class="iso-ring" d="M320 92 C390 92 420 130 420 160 C420 205 380 230 320 228 C255 226 222 200 222 160 C222 120 260 92 320 92Z" stroke="#3c50b4" opacity=".9"/>
+          <path class="iso-ring" d="M320 108 C378 108 400 135 400 160 C400 196 368 214 320 212 C268 210 242 192 242 160 C242 130 272 108 320 108Z" stroke="#21a0d2"/>
+          <path class="iso-ring" d="M320 124 C362 124 380 142 380 160 C380 186 356 198 320 197 C284 196 262 184 262 160 C262 140 284 124 320 124Z" stroke="#2ca25f"/>
+          <path class="iso-ring" d="M320 136 C348 136 362 148 362 160 C362 178 346 186 320 186 C296 186 280 176 280 160 C280 146 296 136 320 136Z" stroke="#f2c500"/>
+          <path class="iso-ring" d="M320 144 C340 144 350 152 350 160 C350 172 338 178 320 178 C302 178 292 170 292 160 C292 152 302 144 320 144Z" stroke="#f47b20"/>
+          <circle class="pulse" cx="320" cy="160" r="46" fill="url(#core)"/>
+          <path d="M306 160H334M320 146V174" stroke="var(--ink)" stroke-width="1.6"/>
+          <text x="20" y="300" font-family="IBM Plex Mono,monospace" font-size="13" fill="var(--mut)">6 MV · 5-field · isodose 20–100 %</text>
+        </svg>
+      </div>
+      <div class="txt">
+        <span class="lab">Section 01</span>
+        <h2>Radiotherapy</h2>
+        <p>Physics of radiation therapy from decay and photon interactions through dosimetry, treatment planning, brachytherapy and shielding, to IMRT and protons.</p>
+        <div class="stats"><span><b>25</b> modules</span><span><b>50</b> worked examples</span><span><b>76</b> questions</span><span><b>7</b> parts</span><span>quiz · formulas</span></div>
+        <span class="go">Enter <svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M1 7h19M14 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+      </div>
+    </a>
+
+    <a class="door soon" href="radiobiology/">
+      <span class="badge">In preparation</span>
+      <div class="art">
+        <svg viewBox="0 0 640 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g stroke="var(--line)" stroke-width="1">
+            <line x1="80" x2="600" y1="40" y2="40"/><line x1="80" x2="600" y1="110" y2="110"/><line x1="80" x2="600" y1="180" y2="180"/><line x1="80" x2="600" y1="250" y2="250"/>
+          </g>
+          <path d="M80 40V270H600" fill="none" stroke="var(--mut)" stroke-width="1.5"/>
+          <path d="M80 40 C140 44 190 62 240 92 C300 128 360 168 420 204 C470 234 520 256 590 282" fill="none" stroke="var(--c2)" stroke-width="3"/>
+          <path d="M80 40 C160 52 240 84 320 122 C400 160 480 196 590 236" fill="none" stroke="var(--mag)" stroke-width="3" stroke-dasharray="7 6" opacity=".8"/>
+          <text x="90" y="30" font-family="IBM Plex Mono,monospace" font-size="13" fill="var(--mut)">surviving fraction (log)</text>
+          <text x="480" y="300" font-family="IBM Plex Mono,monospace" font-size="13" fill="var(--mut)">dose (Gy)</text>
+          <g transform="translate(470 70)" opacity=".85">
+            <path d="M0 0 C20 20 40 -20 60 0 S100 20 120 0" fill="none" stroke="var(--c3)" stroke-width="2.4"/>
+            <path d="M0 14 C20 34 40 -6 60 14 S100 34 120 14" fill="none" stroke="var(--c4)" stroke-width="2.4"/>
+            <path d="M54 -8 L66 22" stroke="var(--yel)" stroke-width="2.5"/>
+          </g>
+        </svg>
+      </div>
+      <div class="txt">
+        <span class="lab">Section 02</span>
+        <h2>Radiobiology</h2>
+        <p>How radiation affects cells and tissues: DNA damage, cell survival, fractionation and tissue response. This section is being prepared.</p>
+        <div class="stats"><span>coming soon</span></div>
+        <span class="go">Preview <svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M1 7h19M14 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+      </div>
+    </a>
+  </nav>
+
+  <section class="support-wrap" id="support" aria-labelledby="sup-h">
+    <div class="sup-card">
+      <div class="cup" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z M17 10h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 2.5c-.8 1 .8 2 0 3M12 2.5c-.8 1 .8 2 0 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+      <div>
+        <p class="k">Support Isocentre</p>
+        <h2 id="sup-h">Keep it free and open</h2>
+        <p>Isocentre has no ads, no paywall and no sign-up. If it helped you learn, a coffee supports new modules, the radiobiology section and hosting.</p>
+      </div>
+      <div class="act">
+        <a class="bmc" data-support href="#support">Buy me a coffee <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 4 12" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+        <span class="note">Optional · opens Buy Me a Coffee</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="cred">
+    <p class="vals">Independent · Shared · Open</p>
+    <p>An open-access project by <b>Tunca Cem Yıldırım</b> and <b>Şevin Ulusoy</b>, medical physics students at Yeditepe University, built with the help of AI tools so that anyone can learn freely. <a href="about/" style="color:var(--mag)">Who we are</a></p>
+  </div>
+  <div class="legal"><span>For education only · not for clinical use</span><span>© 2026 Tunca Cem Yıldırım</span></div>
+</footer>
+
+<div id="ios-tip" hidden role="dialog" aria-label="Install on iPhone or iPad" style="position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;background:var(--soft);border:1px solid var(--line);box-shadow:0 8px 30px #0008"><p style="margin:0;flex:1">To install: tap <b>Share</b> in Safari, then <b>Add to Home Screen</b>.</p><button type="button" aria-label="Close" style="background:none;border:0;font-size:26px;cursor:pointer">×</button></div>
+
+<script>
+// Slow rotating beams that cross at an isocentre behind the title.
+(() => {
+  const cv = document.getElementById('beams'), ctx = cv.getContext('2d');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W = 0, H = 0, glow = '79,216,255', t0 = performance.now(), raf = 0;
+  const readGlow = () => { glow = getComputedStyle(document.documentElement).getPropertyValue('--glow').trim() || glow; };
+  const size = () => { const r = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); };
+  const draw = now => {
+    const t = (now - t0) / 1000;
+    ctx.clearRect(0, 0, W, H);
+    const cx = W * (W > 900 ? 0.78 : 0.7), cy = H * 0.22, L = Math.hypot(W, H);
+    ctx.globalCompositeOperation = 'lighter';
+    const n = 7;
+    for (let i = 0; i < n; i++) {
+      const a = t * 0.05 + i * Math.PI * 2 / n, w = 26 + 8 * Math.sin(t * 0.3 + i);
+      const sx = cx + Math.cos(a) * L, sy = cy + Math.sin(a) * L;
+      const g = ctx.createLinearGradient(sx, sy, cx, cy);
+      g.addColorStop(0, `rgba(${glow},0)`); g.addColorStop(1, `rgba(${glow},.10)`);
+      const px = -Math.sin(a), py = Math.cos(a);
+      ctx.fillStyle = g; ctx.beginPath();
+      ctx.moveTo(sx + px * w * 3, sy + py * w * 3); ctx.lineTo(sx - px * w * 3, sy - py * w * 3);
+      ctx.lineTo(cx - px * w * .5, cy - py * w * .5); ctx.lineTo(cx + px * w * .5, cy + py * w * .5); ctx.fill();
+    }
+    const r = 140 + 12 * Math.sin(t * 0.8), rg = ctx.createRadialGradient(cx, cy, 0, cx, cy, r);
+    rg.addColorStop(0, `rgba(${glow},.35)`); rg.addColorStop(.4, `rgba(${glow},.08)`); rg.addColorStop(1, `rgba(${glow},0)`);
+    ctx.fillStyle = rg; ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fill();
+    ctx.globalCompositeOperation = 'source-over';
+    if (!still) raf = requestAnimationFrame(draw);
+  };
+  readGlow(); size();
+  new ResizeObserver(() => { size(); if (still) draw(performance.now()); }).observe(cv);
+  addEventListener('themechange', () => { readGlow(); if (still) draw(performance.now()); });
+  document.addEventListener('visibilitychange', () => { if (still) return; cancelAnimationFrame(raf); if (!document.hidden) raf = requestAnimationFrame(draw); });
+  raf = requestAnimationFrame(draw);
+})();
+// Offline support and install button.
+(() => {
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
+  const btn = document.getElementById('install'), tip = document.getElementById('ios-tip');
+  if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) return;
+  let deferred = null;
+  addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e; btn.hidden = false; });
+  addEventListener('appinstalled', () => { btn.hidden = true; });
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (ios) btn.hidden = false;
+  btn.addEventListener('click', async () => { if (deferred) { deferred.prompt(); await deferred.userChoice; deferred = null; btn.hidden = true; } else if (ios) tip.hidden = false; });
+  tip.querySelector('button').addEventListener('click', () => { tip.hidden = true; });
+})();
+</script>
+</body>
+</html>

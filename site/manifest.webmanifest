@@ -1,0 +1,24 @@
+{
+  "name": "Isocentre: radiation science learning",
+  "short_name": "Isocentre",
+  "description": "Interactive learning for medical physics students: radiotherapy physics, with radiobiology to follow.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#040812",
+  "theme_color": "#040812",
+  "lang": "en",
+  "categories": ["education", "medical"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Radiotherapy course", "url": "./radiotherapy/", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Radiotherapy quiz", "url": "./radiotherapy/#quiz", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Formula sheet", "url": "./radiotherapy/#formulas", "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
