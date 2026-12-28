@@ -83,7 +83,7 @@ body{min-height:100vh;display:flex;flex-direction:column}
 .next .k::before{content:'';width:34px;height:1px;background:var(--mag)}
 .next h2{font-size:clamp(28px,3.2vw,40px);font-weight:700;letter-spacing:.03em}
 .next .lead{color:var(--mut);max-width:62ch;margin:10px 0 0}
-.road{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px;padding-top:22px}
+.road{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:26px;padding-top:22px}
 .road::before{content:'';position:absolute;left:12px;right:12px;top:0;height:2px;background:linear-gradient(90deg,var(--mag),rgba(var(--glow),.15))}
 .step{position:relative;display:flex;flex-direction:column;gap:10px;padding:20px;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--soft) 88%,transparent);backdrop-filter:blur(6px)}
 .step::before{content:'';position:absolute;top:-29px;left:20px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--mag);box-shadow:0 0 12px rgba(var(--glow),.5)}
@@ -96,8 +96,9 @@ body{min-height:100vh;display:flex;flex-direction:column}
 .chip.go{color:var(--mag);border-color:rgba(var(--glow),.5);background:rgba(var(--glow),.08)}
 .chip.wip{color:var(--ok);border-color:color-mix(in srgb,var(--ok) 50%,transparent);background:var(--ok-bg)}
 .step a{color:var(--mag);font-weight:600}
-@media(max-width:1000px){.road{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){.road{grid-template-columns:1fr;padding-top:0;padding-left:22px}.road::before{left:0;right:auto;top:12px;bottom:12px;width:2px;height:auto;background:linear-gradient(180deg,var(--mag),rgba(var(--glow),.15))}.step::before{top:22px;left:-29px}}
+@media(max-width:1180px){.road{grid-template-columns:repeat(3,1fr);padding-top:0}.road::before,.step::before{display:none}}
+@media(max-width:860px){.road{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.road::before,.step::before{display:block}.road{grid-template-columns:1fr;padding-top:0;padding-left:22px}.road::before{left:0;right:auto;top:12px;bottom:12px;width:2px;height:auto;background:linear-gradient(180deg,var(--mag),rgba(var(--glow),.15))}.step::before{top:22px;left:-29px}}
 </style>
 </head>
 <body>
@@ -207,18 +208,25 @@ body{min-height:100vh;display:flex;flex-direction:column}
         <ul><li>More worked examples and questions</li><li>New interactive figures</li><li>Corrections and clearer explanations</li></ul>
       </article>
       <article class="step">
-        <span class="chip">Planned</span>
-        <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="13" y="4" width="8" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="13" width="8" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M17 14v5M14.5 16.5h5" stroke="currentColor" stroke-width="1.8"/></svg></div>
-        <h3>More courses</h3>
-        <p>New sections where medical physics and biophysics meet.</p>
-        <ul><li>Radiation protection</li><li>Nuclear medicine physics</li><li>Medical imaging physics</li></ul>
-      </article>
-      <article class="step">
         <span class="chip">Coming soon</span>
         <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 6h16v10H9l-5 4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 10h8M8 13h5" stroke="currentColor" stroke-width="1.6"/></svg></div>
         <h3>Contact and feedback</h3>
         <p>A simple way to reach us: ask a question, report a mistake or suggest a topic.</p>
         <ul><li>Contact details will appear on the <a href="about/">About</a> page</li><li>Topic suggestions from students</li></ul>
+      </article>
+      <article class="step">
+        <span class="chip">Planned</span>
+        <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div>
+        <h3>Language options</h3>
+        <p>A language switch in the menu, so you can learn in the language you think in.</p>
+        <ul><li>Turkish first</li><li>More languages later</li></ul>
+      </article>
+      <article class="step">
+        <span class="chip">Further goals</span>
+        <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="13" y="4" width="8" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="13" width="8" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M17 14v5M14.5 16.5h5" stroke="currentColor" stroke-width="1.8"/></svg></div>
+        <h3>More courses</h3>
+        <p>New sections where medical physics and biophysics meet.</p>
+        <ul><li>Nuclear medicine physics</li><li>Radiation protection</li><li>Medical imaging physics</li></ul>
       </article>
     </div>
   </section>
