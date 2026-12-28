@@ -1,12 +1,13 @@
 // Isocentre offline support. Bump VERSION whenever you change any file so installed copies update.
-const VERSION = 'iso-v11';
+const VERSION = 'iso-v12';
 const LOCAL = [
   './', './index.html', './manifest.webmanifest',
   './assets/theme.css', './assets/theme.js',
   './assets/icons/icon-192.png', './assets/icons/icon-512.png', './assets/icons/favicon-32.png', './assets/icons/apple-touch-icon.png',
   './radiotherapy/', './radiotherapy/index.html', './radiotherapy/content.js', './radiotherapy/figs1.js', './radiotherapy/figs2.js', './radiotherapy/examples1.js', './radiotherapy/examples2.js', './radiotherapy/app.js',
   './radiobiology/', './radiobiology/index.html',
-  './about/', './about/index.html'
+  './about/', './about/index.html',
+  './terms/', './terms/index.html'
 ];
 const FONTS = 'https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap';
 const CDN = [
