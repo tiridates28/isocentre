@@ -1,5 +1,5 @@
 // Isocentre offline support. Bump VERSION whenever you change any file so installed copies update.
-const VERSION = 'iso-v10';
+const VERSION = 'iso-v11';
 const LOCAL = [
   './', './index.html', './manifest.webmanifest',
   './assets/theme.css', './assets/theme.js',

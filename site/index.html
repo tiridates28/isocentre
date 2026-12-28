@@ -76,7 +76,29 @@ body{min-height:100vh;display:flex;flex-direction:column}
 #install{display:inline-flex;align-items:center;gap:7px;height:40px}
 #install[hidden],#ios-tip[hidden]{display:none!important}
 @media(max-width:560px){#install{width:40px;padding:0;justify-content:center}#install .long{display:none}}
-.support-wrap{padding:0 max(5vw,18px) clamp(28px,5vh,48px);max-width:1240px;width:100%;margin:0 auto}</style>
+.support-wrap{padding:0 max(5vw,18px) clamp(28px,5vh,48px);max-width:1240px;width:100%;margin:0 auto}
+/* what's next */
+.next{padding:clamp(8px,2vh,16px) max(5vw,18px) clamp(28px,5vh,48px);max-width:1240px;width:100%;margin:0 auto}
+.next .k{font:600 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mag);margin:0 0 6px;display:flex;align-items:center;gap:10px}
+.next .k::before{content:'';width:34px;height:1px;background:var(--mag)}
+.next h2{font-size:clamp(28px,3.2vw,40px);font-weight:700;letter-spacing:.03em}
+.next .lead{color:var(--mut);max-width:62ch;margin:10px 0 0}
+.road{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px;padding-top:22px}
+.road::before{content:'';position:absolute;left:12px;right:12px;top:0;height:2px;background:linear-gradient(90deg,var(--mag),rgba(var(--glow),.15))}
+.step{position:relative;display:flex;flex-direction:column;gap:10px;padding:20px;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--soft) 88%,transparent);backdrop-filter:blur(6px)}
+.step::before{content:'';position:absolute;top:-29px;left:20px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--mag);box-shadow:0 0 12px rgba(var(--glow),.5)}
+.step.now::before{background:var(--mag)}
+.step .ic{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:rgba(var(--glow),.12);color:var(--mag)}
+.step h3{font-size:20px;font-weight:700;letter-spacing:.02em}
+.step p{margin:0;color:var(--mut);font-size:15px}
+.step ul{margin:0;padding-left:1.1em;color:var(--mut);font-size:14px;display:grid;gap:3px}
+.chip{align-self:flex-start;font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:4px 9px;border-radius:999px;border:1px solid var(--line);color:var(--mut)}
+.chip.go{color:var(--mag);border-color:rgba(var(--glow),.5);background:rgba(var(--glow),.08)}
+.chip.wip{color:var(--ok);border-color:color-mix(in srgb,var(--ok) 50%,transparent);background:var(--ok-bg)}
+.step a{color:var(--mag);font-weight:600}
+@media(max-width:1000px){.road{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.road{grid-template-columns:1fr;padding-top:0;padding-left:22px}.road::before{left:0;right:auto;top:12px;bottom:12px;width:2px;height:auto;background:linear-gradient(180deg,var(--mag),rgba(var(--glow),.15))}.step::before{top:22px;left:-29px}}
+</style>
 </head>
 <body>
 <header class="top">
@@ -164,6 +186,42 @@ body{min-height:100vh;display:flex;flex-direction:column}
       </div>
     </a>
   </nav>
+
+  <section class="next" id="next" aria-labelledby="next-h">
+    <p class="k">Roadmap</p>
+    <h2 id="next-h">What's next</h2>
+    <p class="lead">Isocentre grows step by step. Here is what we are working on now and what comes after.</p>
+    <div class="road">
+      <article class="step now">
+        <span class="chip go">Starting now</span>
+        <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="7" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg></div>
+        <h3>Radiobiology section</h3>
+        <p>The second course begins, in the same visual style as radiotherapy.</p>
+        <ul><li>Cell survival and the LQ model</li><li>Fractionation, BED and EQD2</li><li>DNA damage and repair</li><li>Tumour and normal tissue response</li></ul>
+      </article>
+      <article class="step">
+        <span class="chip wip">In progress</span>
+        <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l4-5 3 3 5-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+        <h3>New course materials</h3>
+        <p>Regular additions to the radiotherapy course.</p>
+        <ul><li>More worked examples and questions</li><li>New interactive figures</li><li>Corrections and clearer explanations</li></ul>
+      </article>
+      <article class="step">
+        <span class="chip">Planned</span>
+        <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="13" y="4" width="8" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="13" width="8" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M17 14v5M14.5 16.5h5" stroke="currentColor" stroke-width="1.8"/></svg></div>
+        <h3>More courses</h3>
+        <p>New sections where medical physics and biophysics meet.</p>
+        <ul><li>Radiation protection</li><li>Nuclear medicine physics</li><li>Medical imaging physics</li></ul>
+      </article>
+      <article class="step">
+        <span class="chip">Coming soon</span>
+        <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 6h16v10H9l-5 4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 10h8M8 13h5" stroke="currentColor" stroke-width="1.6"/></svg></div>
+        <h3>Contact and feedback</h3>
+        <p>A simple way to reach us: ask a question, report a mistake or suggest a topic.</p>
+        <ul><li>Contact details will appear on the <a href="about/">About</a> page</li><li>Topic suggestions from students</li></ul>
+      </article>
+    </div>
+  </section>
 
   <section class="support-wrap" id="support" aria-labelledby="sup-h">
     <div class="sup-card">
