@@ -43,5 +43,4 @@ User-agent: Kangaroo Bot
 User-agent: img2dataset
 Disallow: /
 
-# Add the sitemap line once it exists:
-# Sitemap: https://isocentre.org/sitemap.xml
+Sitemap: https://isocentre.org/sitemap.xml
