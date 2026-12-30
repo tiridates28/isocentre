@@ -380,10 +380,10 @@ window.RT_MODULES = [
   sections: [
     {h: 'Correction-based (type a)', t: String.raw`<p>Start from measured water data (PDD, TMR, profiles) and correct for contour, obliquity and density along the ray (EPL, Batho). Fast and transparent; used for independent MU checks. They miss lateral scatter and electron transport changes.</p>`},
     {h: 'Kernel-based', t: String.raw`<p>Dose = TERMA convolved with an energy deposition kernel (point kernel from Monte Carlo). <b>Pencil beam</b> methods scale kernels in one dimension only (type a). <b>Convolution/superposition</b> and <b>collapsed cone</b> (and AAA, partly) scale kernels by density in 3D (type b), so they model lateral electron transport reasonably.</p>
-    \[D(\vec r)=\int T(\vec r\,')\,K(\vec r-\vec r\,')\,d^3r'\]`},
+    \[D(\vec r)=\int T(\vec r^{\,\prime})\,K(\vec r-\vec r^{\,\prime})\,d^3r'\]`},
     {h: 'Transport-based', t: String.raw`<p><b>Monte Carlo</b> simulates individual particle histories; statistical noise falls as \(1/\sqrt N\). <b>Grid-based Boltzmann solvers</b> (e.g. Acuros XB) solve the transport equation deterministically. Both report dose to medium or dose to water; the difference matters in bone. These are the reference in lung, at interfaces and for small fields.</p>`}
   ],
-  eqs: [String.raw`D(\vec r)=\int T(\vec r\,')\,K(\vec r-\vec r\,')\,d^3r'`, String.raw`\sigma_{MC}\propto\frac{1}{\sqrt N}`],
+  eqs: [String.raw`D(\vec r)=\int T(\vec r^{\,\prime})\,K(\vec r-\vec r^{\,\prime})\,d^3r'`, String.raw`\sigma_{MC}\propto\frac{1}{\sqrt N}`],
   qs: [
     {q: 'TERMA stands for…', o: ['Total energy released per unit mass', 'Transferred electron radiation mass attenuation', 'Total electron range in matter', 'Tissue equivalent radiation measurement'], a: 0, e: 'TERMA = total energy released per unit mass by primary photons: μ/ρ × Ψ.'},
     {q: 'To halve the statistical uncertainty of a Monte Carlo calculation, the number of histories must…', o: ['quadruple', 'double', 'halve', 'stay the same'], a: 0, e: 'σ ∝ 1/√N: halving σ needs 4N.'},

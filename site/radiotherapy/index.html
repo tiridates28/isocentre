@@ -111,6 +111,14 @@ pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
 .eqgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px;margin-top:10px}
 .eq{background:var(--soft);border-radius:10px;padding:4px 14px;overflow-x:auto}
 .fsm{margin:18px 0}.fsm>a{font-weight:700}
+.fxgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px;margin-top:12px}
+.fx{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:14px 16px 12px;min-width:0;display:flex;flex-direction:column}
+.fx h3{font:600 12.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mag);margin:0}
+.fxe{overflow-x:auto;overflow-y:hidden}.fxe .katex-display{margin:.6em 0 .7em}
+.fx dl{margin:0;display:grid;gap:4px;font-size:14px;border-top:1px dashed var(--line);padding-top:9px}
+.fx dl>div{display:grid;grid-template-columns:minmax(52px,auto) 1fr;gap:10px;align-items:baseline}
+.fx dt{text-align:right;white-space:nowrap}.fx dd{margin:0;color:var(--mut)}
+.fxu{margin:10px 0 0;font-size:14px;line-height:1.5;padding:8px 10px;border-radius:8px;background:rgba(var(--glow),.07);border-left:3px solid var(--mag)}
 .katex{font-size:1.06em}.eq .katex-display{margin:.7em 0}
 
 /* figure */
@@ -277,6 +285,7 @@ th{font-size:13px;color:var(--mut)}
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
 <script defer src="content.js"></script>
+<script defer src="formulas.js"></script>
 <script defer src="figs1.js"></script>
 <script defer src="figs2.js"></script>
 <script defer src="examples1.js"></script>

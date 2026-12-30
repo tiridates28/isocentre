@@ -102,6 +102,10 @@ main.addEventListener('click', e => {
 });
 
 /* ---------- views ---------- */
+/* formula cards: name, equation, symbols, when to use */
+const FX = window.RT_FORMULAS || {};
+const eqCards = m => FX[m.id] ? `<div class="fxgrid">${FX[m.id].map(x => `<div class="fx"><h3>${x.n}</h3><div class="fxe">\\[${x.f}\\]</div>${x.w && x.w.length ? `<dl>${x.w.map(([k, v]) => `<div><dt>\\(${k}\\)</dt><dd>${v}</dd></div>`).join('')}</dl>` : ''}${x.u ? `<p class="fxu">${x.u}</p>` : ''}</div>`).join('')}</div>`
+  : `<div class="eqgrid">${m.eqs.map(e => `<div class="eq">\\[${e}\\]</div>`).join('')}</div>`;
 const viewModule = m => {
   const idx = MODS.indexOf(m), prev = MODS[idx - 1], next = MODS[idx + 1], p = partOf(m.part), sc = modScore(m);
   document.title = m.title + ' · Radiotherapy · Isocentre';
@@ -110,7 +114,7 @@ const viewModule = m => {
     <h1>${m.title}</h1><p class="lede">${m.lede}</p></header>
     <div class="figs">${m.figs.map(f => `<div class="fighost" data-fig="${f}"></div>`).join('')}</div>
     <div class="body">${m.sections.map(s => `<section><h2>${s.h}</h2>${s.t}</section>`).join('')}</div>
-    <section class="eqs"><h2>Key equations</h2><div class="eqgrid">${m.eqs.map(e => `<div class="eq">\\[${e}\\]</div>`).join('')}</div></section>
+    <section class="eqs"><h2>Key equations</h2>${eqCards(m)}</section>
     ${exSection(m)}
     <section class="qs"><div class="qh"><h2>Check yourself</h2><span id="qscore" class="mut">${sc.ok} of ${sc.n} correct</span><button type="button" class="link" id="qreset">Reset answers</button></div>
     ${m.qs.map((q, i) => qHTML(m, q, i)).join('')}</section>
@@ -141,8 +145,8 @@ const viewHome = () => {
 
 const viewFormulas = () => {
   document.title = 'Formula sheet · Radiotherapy · Isocentre';
-  main.innerHTML = `<article class="mod"><header class="mh"><p class="crumb"><a href="#">Course</a> / Reference</p><h1>Formula sheet</h1><p class="lede">Every key equation in the course, in curriculum order. Select a module name to open it.</p></header>
-  ${PARTS.map(p => `<section class="fs"><h2>${p.title}</h2>${MODS.filter(m => m.part === p.id).map(m => `<div class="fsm"><a href="#${m.id}">${m.title}</a><div class="eqgrid">${m.eqs.map(e => `<div class="eq">\\[${e}\\]</div>`).join('')}</div></div>`).join('')}</section>`).join('')}</article>`;
+  main.innerHTML = `<article class="mod"><header class="mh"><p class="crumb"><a href="#">Course</a> / Reference</p><h1>Formula sheet</h1><p class="lede">Every key equation in the course, in curriculum order: what each symbol means, its units, and when the formula applies. Select a module name to open it.</p></header>
+  ${PARTS.map(p => `<section class="fs"><h2>${p.title}</h2>${MODS.filter(m => m.part === p.id).map(m => `<div class="fsm"><a href="#${m.id}">${m.title}</a>${eqCards(m)}</div>`).join('')}</section>`).join('')}</article>`;
   math(main);
 };
 
