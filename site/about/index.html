@@ -113,6 +113,25 @@ section.blk{padding:clamp(26px,4vh,40px) 0;border-top:1px solid var(--line)}
 .ab-ftr a{color:var(--mag)}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.mark{display:none}.vals{grid-template-columns:1fr}}
 @media(max-width:520px){.person{grid-template-columns:1fr}.avatar{width:72px;height:72px;font-size:26px}}
+/* contact form */
+.cf{display:grid;gap:14px;max-width:680px;margin-top:18px}
+.cf .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cf label{display:grid;gap:6px;font:600 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.cf input,.cf textarea{width:100%;box-sizing:border-box;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:11px 12px;text-transform:none;letter-spacing:normal}
+.cf textarea{min-height:170px;resize:vertical;line-height:1.5}
+.cf input:focus,.cf textarea:focus{outline:2px solid var(--mag);outline-offset:1px;border-color:transparent}
+.cf .hint{display:flex;justify-content:space-between;gap:12px;font:400 13px var(--mono);color:var(--mut);text-transform:none;letter-spacing:normal}
+.cf .hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.cf .act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.cf button{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 20px;border:0;border-radius:10px;background:var(--mag);color:var(--mag-ink);font:600 15px var(--head);letter-spacing:.05em;text-transform:uppercase;cursor:pointer}
+.cf button:disabled{opacity:.6;cursor:wait}
+.cf .note{font-size:13px;color:var(--mut);max-width:52ch;margin:0}
+.cf-status{margin:0;font-size:15px;min-height:1.4em}
+.cf-status[data-kind=ok]{color:var(--ok)}
+.cf-status[data-kind=err]{color:var(--bad)}
+.cf-status[data-kind=busy]{color:var(--mut)}
+.cf-turnstile[hidden]{display:none}
+@media(max-width:600px){.cf .row{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -246,6 +265,23 @@ section.blk{padding:clamp(26px,4vh,40px) 0;border-top:1px solid var(--line)}
       <p>Your course progress is stored only in your own browser and never sent anywhere. <a href="../terms/" style="color:var(--mag)">Read the terms &amp; privacy</a>. Fonts and the maths display library are loaded from Google Fonts and cdnjs, as on most websites.</p>
     </section>
 
+    <section class="blk" id="contact" aria-labelledby="h-contact">
+      <p class="k">Contact</p>
+      <h2 id="h-contact">Write to us</h2>
+      <p>Ask a question, report a mistake in a module or suggest a topic. We read every message and reply by email.</p>
+      <form class="cf" id="contact-form" novalidate>
+        <div class="row">
+          <label>Your email<input name="email" type="email" autocomplete="email" maxlength="254" required placeholder="name@example.com"><span class="hint">We reply to this address.</span></label>
+          <label>Subject<input name="subject" type="text" maxlength="150" required placeholder="e.g. Mistake in the TMR module"></label>
+        </div>
+        <label>Message<textarea name="message" maxlength="5000" required placeholder="Which module or figure is it about? What did you expect?"></textarea><span class="hint"><span></span><span class="cf-count">0 / 5000</span></span></label>
+        <div class="hp" aria-hidden="true"><label>Leave this field empty<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+        <div class="cf-turnstile" hidden></div>
+        <div class="act"><button type="submit"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 8 14.5 2 11 14 7.5 9.5Z M7.5 9.5 14.5 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>Send message</button><p class="note">Your message is delivered to our inbox by Cloudflare and is not stored on this site. See the <a href="../terms/" style="color:var(--mag)">privacy terms</a>.</p></div>
+        <p class="cf-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
     <section class="blk" id="support" aria-labelledby="sup-h">
       <div class="sup-card">
         <div class="cup" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z M17 10h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 2.5c-.8 1 .8 2 0 3M12 2.5c-.8 1 .8 2 0 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
@@ -264,6 +300,7 @@ section.blk{padding:clamp(26px,4vh,40px) 0;border-top:1px solid var(--line)}
 </main>
 
 <footer class="ab-ftr">Independent · Shared · Open · by Tunca Cem Yıldırım &amp; Şevin Ulusoy · For education only · <a href="../terms/">Terms &amp; privacy</a> · © 2026 Tunca Cem Yıldırım</footer>
+<script src="../assets/contact.js" defer></script>
 <script>if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('../sw.js', {scope: '../'}).catch(() => {});</script>
 </body>
 </html>
