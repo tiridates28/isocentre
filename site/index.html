@@ -110,7 +110,7 @@ body{min-height:100vh;display:flex;flex-direction:column}
 .step p{margin:0;color:var(--mut);font-size:15px}
 .step ul{margin:0;padding-left:1.1em;color:var(--mut);font-size:14px;display:grid;gap:3px}
 .chip{align-self:flex-start;font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:4px 9px;border-radius:999px;border:1px solid var(--line);color:var(--mut)}
-.chip.go{color:var(--mag);border-color:rgba(var(--glow),.5);background:rgba(var(--glow),.08)}
+.chip.done{color:var(--mag);border-color:rgba(var(--glow),.5);background:rgba(var(--glow),.08)}
 .chip.wip{color:var(--ok);border-color:color-mix(in srgb,var(--ok) 50%,transparent);background:var(--ok-bg)}
 .step a{color:var(--mag);font-weight:600}
 @media(max-width:1180px){.road{grid-template-columns:repeat(3,1fr);padding-top:0}.road::before,.step::before{display:none}}
@@ -232,7 +232,7 @@ body{min-height:100vh;display:flex;flex-direction:column}
         <ul><li>Contact details will appear on the <a href="about/">About</a> page</li><li>Topic suggestions from students</li></ul>
       </article>
       <article class="step">
-        <span class="chip go">Turkish available</span>
+        <span class="chip done">Turkish available</span>
         <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div>
         <h3>Language options</h3>
         <p>Learn in the language you think in. Use the EN | TR switch at the top of every page.</p>
