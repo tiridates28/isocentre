@@ -1,5 +1,5 @@
 // Isocentre offline support. Bump VERSION whenever you change any file so installed copies update.
-const VERSION = 'iso-v18';
+const VERSION = 'iso-v19';
 const LOCAL = [
   './', './index.html', './manifest.webmanifest',
   './assets/theme.css', './assets/theme.js',
@@ -7,7 +7,12 @@ const LOCAL = [
   './radiotherapy/', './radiotherapy/index.html', './radiotherapy/content.js', './radiotherapy/formulas.js', './radiotherapy/figs1.js', './radiotherapy/figs2.js', './radiotherapy/examples1.js', './radiotherapy/examples2.js', './radiotherapy/app.js',
   './radiobiology/', './radiobiology/index.html',
   './about/', './about/index.html',
-  './terms/', './terms/index.html'
+  './terms/', './terms/index.html',
+  './tr/', './tr/index.html',
+  './tr/radiotherapy/', './tr/radiotherapy/index.html', './tr/radiotherapy/content.js', './tr/radiotherapy/formulas.js', './tr/radiotherapy/figs-tr.js', './tr/radiotherapy/examples1.js', './tr/radiotherapy/examples2.js',
+  './tr/radiobiology/', './tr/radiobiology/index.html',
+  './tr/about/', './tr/about/index.html',
+  './tr/terms/', './tr/terms/index.html'
 ];
 const FONTS = 'https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap';
 const CDN = [

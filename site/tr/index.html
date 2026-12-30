@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="cherenkov">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Isocentre: radyasyon bilimi, görerek öğrenin</title>
+<meta name="description" content="Medikal fizik öğrencileri için etkileşimli öğrenme. Radyoterapi fiziği ya da radyobiyoloji seçin.">
+<meta name="author" content="Tunca Cem Yıldırım, Şevin Ulusoy">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Isocentre">
+<meta property="og:title" content="Isocentre: radyasyon bilimi, görerek öğrenin">
+<meta property="og:description" content="Medikal fizik öğrencileri için ücretsiz, etkileşimli kurslar. Canlı şekiller, çözümlü örnekler ve sorularla radyoterapi fiziği. Radyobiyoloji yakında.">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://isocentre.org/tr/">
+<link rel="alternate" hreflang="en" href="https://isocentre.org/">
+<link rel="alternate" hreflang="tr" href="https://isocentre.org/tr/">
+<link rel="alternate" hreflang="x-default" href="https://isocentre.org/">
+<meta property="og:url" content="https://isocentre.org/tr/">
+<meta property="og:image" content="https://isocentre.org/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#040812">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Isocentre">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","url":"https://isocentre.org/tr/","name":"Isocentre: radyasyon bilimi, görerek öğrenin","inLanguage":"tr","isPartOf":{"@id":"https://isocentre.org/#website"}}
+</script>
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="../assets/icons/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/theme.css">
+<script src="../assets/theme.js"></script>
+<style>
+body{min-height:100vh;display:flex;flex-direction:column}
+.stage{position:relative;flex:1;display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
+.stage::before{content:'';position:absolute;inset:0;z-index:-2;background:
+  linear-gradient(var(--grid) 1px,transparent 1px) 0 0/40px 40px,
+  linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/40px 40px}
+#beams{position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
+.intro{padding:clamp(40px,8vh,96px) max(5vw,18px) 10px;max-width:1240px;width:100%;margin:0 auto}
+.kicker{font:500 14px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--mag);margin:0 0 14px;display:flex;align-items:center;gap:10px}
+.kicker::before{content:'';width:34px;height:1px;background:var(--mag)}
+.intro h1{font-size:clamp(46px,9vw,112px);font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:.92;
+  text-shadow:0 0 38px rgba(var(--glow),.35)}
+.intro h1 span{color:var(--mag)}
+.intro p{font-size:clamp(17px,1.6vw,20px);max-width:56ch;color:var(--mut);margin:18px 0 0}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(14px,2vw,24px);padding:clamp(24px,5vh,48px) max(5vw,18px);max-width:1240px;width:100%;margin:0 auto}
+.door{position:relative;display:grid;grid-template-rows:auto 1fr;border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;color:var(--ink);
+  background:color-mix(in srgb,var(--soft) 82%,transparent);backdrop-filter:blur(6px);transition:border-color .2s,box-shadow .2s,transform .2s}
+.door:hover,.door:focus-visible{border-color:rgba(var(--glow),.75);box-shadow:0 0 0 1px rgba(var(--glow),.4),0 24px 60px rgba(var(--glow),.14);transform:translateY(-3px)}
+.door .art{aspect-ratio:16/8;background:var(--hvbg);border-bottom:1px solid var(--line);position:relative}
+.door .art svg{position:absolute;inset:0;width:100%;height:100%}
+.door .txt{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px}
+.door .lab{font:500 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.door h2{font-size:clamp(30px,3.4vw,42px);font-weight:700;letter-spacing:.03em}
+.door p{margin:0;color:var(--mut);max-width:52ch}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.stats span{font:500 14px var(--mono);padding:4px 10px;border-radius:6px;border:1px solid var(--line);background:var(--bg)}
+.stats b{color:var(--mag);font-weight:600}
+.go{margin-top:auto;padding-top:8px;display:inline-flex;align-items:center;gap:10px;font:600 17px var(--head);letter-spacing:.04em;text-transform:uppercase;color:var(--mag)}
+.go svg{transition:transform .2s}.door:hover .go svg{transform:translateX(5px)}
+.door.soon .go{color:var(--mut)}
+.badge{position:absolute;top:14px;right:14px;z-index:2;font:600 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:6px;
+  color:#1a1400;background:repeating-linear-gradient(-45deg,var(--yel) 0 10px,#e0b000 10px 20px)}
+.ftr{padding:20px max(5vw,18px) calc(26px + env(safe-area-inset-bottom));font-size:14px;color:var(--mut);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;max-width:1240px;width:100%;margin:0 auto}
+.ftr span{font-family:var(--mono);font-size:13px}
+.ftr .cred{max-width:62ch}.ftr .cred p{margin:0}.ftr .cred b{color:var(--ink);font-weight:600}
+.ftr .vals{font:600 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mag);margin-bottom:4px!important}
+.ftr .legal{display:flex;flex-direction:column;gap:2px;align-self:flex-end;text-align:right}
+@media(max-width:700px){.ftr .legal{text-align:left;align-self:auto}}
+.intro .tag{font:600 clamp(19px,2vw,24px)/1.3 var(--head);letter-spacing:.03em;color:var(--ink);margin:16px 0 0}
+.intro .tag+p{margin-top:10px}
+/* door art */
+.iso-ring{fill:none;stroke-width:2}
+.pulse{animation:pulse 3.2s ease-in-out infinite;transform-origin:50% 50%;transform-box:fill-box}
+@keyframes pulse{50%{opacity:.55}}
+.spin{animation:spin 40s linear infinite;transform-origin:320px 160px}
+@keyframes spin{to{transform:rotate(360deg)}}
+#install{flex:none;font:600 14px var(--head);letter-spacing:.05em;text-transform:uppercase;color:var(--mag-ink);background:var(--mag);border:0;border-radius:8px;padding:9px 12px;cursor:pointer}
+#install{display:inline-flex;align-items:center;gap:7px;height:40px}
+#install[hidden],#ios-tip[hidden]{display:none!important}
+@media(max-width:560px){#install{width:40px;padding:0;justify-content:center}#install .long{display:none}}
+.support-wrap{padding:0 max(5vw,18px) clamp(28px,5vh,48px);max-width:1240px;width:100%;margin:0 auto}
+/* what's next */
+.next{padding:clamp(8px,2vh,16px) max(5vw,18px) clamp(28px,5vh,48px);max-width:1240px;width:100%;margin:0 auto}
+.next .k{font:600 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mag);margin:0 0 6px;display:flex;align-items:center;gap:10px}
+.next .k::before{content:'';width:34px;height:1px;background:var(--mag)}
+.next h2{font-size:clamp(28px,3.2vw,40px);font-weight:700;letter-spacing:.03em}
+.next .lead{color:var(--mut);max-width:62ch;margin:10px 0 0}
+.road{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:26px;padding-top:22px}
+.road::before{content:'';position:absolute;left:12px;right:12px;top:0;height:2px;background:linear-gradient(90deg,var(--mag),rgba(var(--glow),.15))}
+.step{position:relative;display:flex;flex-direction:column;gap:10px;padding:20px;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--soft) 88%,transparent);backdrop-filter:blur(6px)}
+.step::before{content:'';position:absolute;top:-29px;left:20px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--mag);box-shadow:0 0 12px rgba(var(--glow),.5)}
+.step.now::before{background:var(--mag)}
+.step .ic{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:rgba(var(--glow),.12);color:var(--mag)}
+.step h3{font-size:20px;font-weight:700;letter-spacing:.02em}
+.step p{margin:0;color:var(--mut);font-size:15px}
+.step ul{margin:0;padding-left:1.1em;color:var(--mut);font-size:14px;display:grid;gap:3px}
+.chip{align-self:flex-start;font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:4px 9px;border-radius:999px;border:1px solid var(--line);color:var(--mut)}
+.chip.go{color:var(--mag);border-color:rgba(var(--glow),.5);background:rgba(var(--glow),.08)}
+.chip.wip{color:var(--ok);border-color:color-mix(in srgb,var(--ok) 50%,transparent);background:var(--ok-bg)}
+.step a{color:var(--mag);font-weight:600}
+@media(max-width:1180px){.road{grid-template-columns:repeat(3,1fr);padding-top:0}.road::before,.step::before{display:none}}
+@media(max-width:860px){.road{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.road::before,.step::before{display:block}.road{grid-template-columns:1fr;padding-top:0;padding-left:22px}.road::before{left:0;right:auto;top:12px;bottom:12px;width:2px;height:auto;background:linear-gradient(180deg,var(--mag),rgba(var(--glow),.15))}.step::before{top:22px;left:-29px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./" aria-label="Isocentre ana sayfa">
+    <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="var(--mag)" stroke-width="1.6"/><g fill="var(--mag)"><path d="M10.5 6.474A11 11 0 0 1 21.5 6.474L18.1 12.363A4.2 4.2 0 0 0 13.9 12.363Z"/><path d="M27 16A11 11 0 0 1 21.5 25.526L18.1 19.637A4.2 4.2 0 0 0 20.2 16Z"/><path d="M10.5 25.526A11 11 0 0 1 5 16L11.8 16A4.2 4.2 0 0 0 13.9 19.637Z"/><circle cx="16" cy="16" r="2.4"/></g></svg>
+    <span>Isocentre</span>
+  </a>
+  <div style="margin-left:auto;display:flex;gap:10px;align-items:center">
+    <a class="lnk" href="about/">Hakkında</a>
+    <a class="sup-btn" data-support href="#support" aria-label="Isocentre'ı Buy Me a Coffee üzerinden destekleyin"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z M17 10h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 2.5c-.8 1 .8 2 0 3M12 2.5c-.8 1 .8 2 0 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="long">Destek</span></a>
+    <button id="install" type="button" hidden aria-label="Uygulamayı yükle"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v9M4 6l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="long">Yükle</span></button>
+    <div data-theme-menu></div>
+  </div>
+</header>
+
+<main class="stage">
+  <canvas id="beams" aria-hidden="true"></canvas>
+  <section class="intro">
+    <p class="kicker">Açık erişim · etkileşimli</p>
+    <h1>Iso<span>centre</span></h1>
+    <p class="tag">Medikal fizik ile biyofiziğin buluştuğu yer.</p>
+    <p>Radyasyon bilimi, görerek; ister tek başınıza ister grupla birlikte öğrenin. Yeni kurs bölümleri adım adım ekleniyor. Aşağıdan birini seçip başlayın.</p>
+  </section>
+
+  <nav class="doors" aria-label="Bir konu seçin">
+    <a class="door" href="radiotherapy/">
+      <div class="art">
+        <svg viewBox="0 0 640 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <radialGradient id="core"><stop offset="0" stop-color="var(--mag)" stop-opacity=".9"/><stop offset=".35" stop-color="var(--mag)" stop-opacity=".35"/><stop offset="1" stop-color="var(--mag)" stop-opacity="0"/></radialGradient>
+            <linearGradient id="bm" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--mag)" stop-opacity="0"/><stop offset="1" stop-color="var(--mag)" stop-opacity=".28"/></linearGradient>
+          </defs>
+          <g class="spin">
+            <polygon points="304,-60 336,-60 330,160 310,160" fill="url(#bm)" transform="rotate(0 320 160)"/>
+            <polygon points="304,-60 336,-60 330,160 310,160" fill="url(#bm)" transform="rotate(72 320 160)"/>
+            <polygon points="304,-60 336,-60 330,160 310,160" fill="url(#bm)" transform="rotate(144 320 160)"/>
+            <polygon points="304,-60 336,-60 330,160 310,160" fill="url(#bm)" transform="rotate(216 320 160)"/>
+            <polygon points="304,-60 336,-60 330,160 310,160" fill="url(#bm)" transform="rotate(288 320 160)"/>
+          </g>
+          <ellipse cx="320" cy="160" rx="150" ry="104" fill="var(--phantom)" opacity=".55" stroke="var(--line)"/>
+          <path class="iso-ring" d="M320 92 C390 92 420 130 420 160 C420 205 380 230 320 228 C255 226 222 200 222 160 C222 120 260 92 320 92Z" stroke="#3c50b4" opacity=".9"/>
+          <path class="iso-ring" d="M320 108 C378 108 400 135 400 160 C400 196 368 214 320 212 C268 210 242 192 242 160 C242 130 272 108 320 108Z" stroke="#21a0d2"/>
+          <path class="iso-ring" d="M320 124 C362 124 380 142 380 160 C380 186 356 198 320 197 C284 196 262 184 262 160 C262 140 284 124 320 124Z" stroke="#2ca25f"/>
+          <path class="iso-ring" d="M320 136 C348 136 362 148 362 160 C362 178 346 186 320 186 C296 186 280 176 280 160 C280 146 296 136 320 136Z" stroke="#f2c500"/>
+          <path class="iso-ring" d="M320 144 C340 144 350 152 350 160 C350 172 338 178 320 178 C302 178 292 170 292 160 C292 152 302 144 320 144Z" stroke="#f47b20"/>
+          <circle class="pulse" cx="320" cy="160" r="46" fill="url(#core)"/>
+          <path d="M306 160H334M320 146V174" stroke="var(--ink)" stroke-width="1.6"/>
+          <text x="20" y="300" font-family="IBM Plex Mono,monospace" font-size="13" fill="var(--mut)">6 MV · 5 alan · izodoz %20–100</text>
+        </svg>
+      </div>
+      <div class="txt">
+        <span class="lab">Bölüm 01</span>
+        <h2>Radyoterapi</h2>
+        <p>Bozunma ve foton etkileşimlerinden dozimetriye, tedavi planlamaya, brakiterapiye ve zırhlamaya, oradan IMRT ve protonlara uzanan radyoterapi fiziği.</p>
+        <div class="stats"><span><b>25</b> modül</span><span><b>50</b> çözümlü örnek</span><span><b>76</b> soru</span><span><b>7</b> bölüm</span><span>test · formüller</span></div>
+        <span class="go">Gir <svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M1 7h19M14 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+      </div>
+    </a>
+
+    <a class="door soon" href="radiobiology/">
+      <span class="badge">Hazırlanıyor</span>
+      <div class="art">
+        <svg viewBox="0 0 640 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <g stroke="var(--line)" stroke-width="1">
+            <line x1="80" x2="600" y1="40" y2="40"/><line x1="80" x2="600" y1="110" y2="110"/><line x1="80" x2="600" y1="180" y2="180"/><line x1="80" x2="600" y1="250" y2="250"/>
+          </g>
+          <path d="M80 40V270H600" fill="none" stroke="var(--mut)" stroke-width="1.5"/>
+          <path d="M80 40 C140 44 190 62 240 92 C300 128 360 168 420 204 C470 234 520 256 590 282" fill="none" stroke="var(--c2)" stroke-width="3"/>
+          <path d="M80 40 C160 52 240 84 320 122 C400 160 480 196 590 236" fill="none" stroke="var(--mag)" stroke-width="3" stroke-dasharray="7 6" opacity=".8"/>
+          <text x="90" y="30" font-family="IBM Plex Mono,monospace" font-size="13" fill="var(--mut)">yaşayan fraksiyon (log)</text>
+          <text x="480" y="300" font-family="IBM Plex Mono,monospace" font-size="13" fill="var(--mut)">doz (Gy)</text>
+          <g transform="translate(470 70)" opacity=".85">
+            <path d="M0 0 C20 20 40 -20 60 0 S100 20 120 0" fill="none" stroke="var(--c3)" stroke-width="2.4"/>
+            <path d="M0 14 C20 34 40 -6 60 14 S100 34 120 14" fill="none" stroke="var(--c4)" stroke-width="2.4"/>
+            <path d="M54 -8 L66 22" stroke="var(--yel)" stroke-width="2.5"/>
+          </g>
+        </svg>
+      </div>
+      <div class="txt">
+        <span class="lab">Bölüm 02</span>
+        <h2>Radyobiyoloji</h2>
+        <p>Radyasyonun hücreleri ve dokuları nasıl etkilediği: DNA hasarı, hücre sağkalımı, fraksiyonlama ve doku yanıtı. Bu bölüm hazırlanıyor.</p>
+        <div class="stats"><span>yakında</span></div>
+        <span class="go">Önizle <svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true"><path d="M1 7h19M14 1l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+      </div>
+    </a>
+  </nav>
+
+  <section class="next" id="next" aria-labelledby="next-h">
+    <p class="k">Yol haritası</p>
+    <h2 id="next-h">Sırada ne var</h2>
+    <p class="lead">Isocentre adım adım büyüyor. Şu anda üzerinde çalıştıklarımız ve sonrasında gelecekler burada.</p>
+    <div class="road">
+      <article class="step now">
+        <span class="chip wip">In progress</span>
+        <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="7" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg></div>
+        <h3>Radyobiyoloji bölümü</h3>
+        <p>İkinci kurs, radyoterapi ile aynı görsel tarzda başlıyor.</p>
+        <ul><li>Hücre sağkalımı ve LQ modeli</li><li>Fraksiyonlama, BED ve EQD2</li><li>DNA hasarı ve onarımı</li><li>Tümör ve normal doku yanıtı</li></ul>
+      </article>
+      <article class="step">
+        <span class="chip wip">In progress</span>
+        <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l4-5 3 3 5-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+        <h3>Yeni kurs materyalleri</h3>
+        <p>Radyoterapi kursuna düzenli eklemeler.</p>
+        <ul><li>Daha fazla çözümlü örnek ve soru</li><li>Yeni etkileşimli şekiller</li><li>Düzeltmeler ve daha açık anlatımlar</li></ul>
+      </article>
+      <article class="step">
+        <span class="chip">Yakında</span>
+        <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M4 6h16v10H9l-5 4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 10h8M8 13h5" stroke="currentColor" stroke-width="1.6"/></svg></div>
+        <h3>İletişim ve geri bildirim</h3>
+        <p>Bize ulaşmanın basit bir yolu: soru sorun, bir hatayı bildirin ya da konu önerin.</p>
+        <ul><li>İletişim bilgileri <a href="about/">Hakkında</a> sayfasında yer alacak</li><li>Öğrencilerden konu önerileri</li></ul>
+      </article>
+      <article class="step">
+        <span class="chip go">Türkçe hazır</span>
+        <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div>
+        <h3>Dil seçenekleri</h3>
+        <p>Düşündüğünüz dilde öğrenin. Her sayfanın üstündeki EN | TR düğmesini kullanın.</p>
+        <ul><li>Türkçe: şimdi kullanılabilir</li><li>Diğer diller daha sonra</li></ul>
+      </article>
+      <article class="step">
+        <span class="chip">İleri hedefler</span>
+        <div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="13" y="4" width="8" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="13" width="8" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M17 14v5M14.5 16.5h5" stroke="currentColor" stroke-width="1.8"/></svg></div>
+        <h3>Daha fazla kurs</h3>
+        <p>Medikal fizik ile biyofiziğin buluştuğu yeni bölümler.</p>
+        <ul><li>Nükleer tıp fiziği</li><li>Radyasyondan korunma</li><li>Tıbbi görüntüleme fiziği</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="support-wrap" id="support" aria-labelledby="sup-h">
+    <div class="sup-card">
+      <div class="cup" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z M17 10h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 2.5c-.8 1 .8 2 0 3M12 2.5c-.8 1 .8 2 0 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+      <div>
+        <p class="k">Isocentre'ı destekleyin</p>
+        <h2 id="sup-h">Ücretsiz ve açık kalsın</h2>
+        <p>Isocentre'da reklam, ödeme duvarı ve kayıt yok. Öğrenmenize yardımcı olduysa bir kahve; yeni modüllere, radyobiyoloji bölümüne ve barındırma masraflarına destek olur.</p>
+      </div>
+      <div class="act">
+        <a class="bmc" data-support href="#support">Bana bir kahve ısmarla <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 4 12" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+        <span class="note">İsteğe bağlı · Buy Me a Coffee açılır</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="cred">
+    <p class="vals">Bağımsız · Paylaşılan · Açık</p>
+    <p>Yeditepe Üniversitesi medikal fizik öğrencileri <b>Tunca Cem Yıldırım</b> ve <b>Şevin Ulusoy</b> tarafından, herkesin özgürce öğrenebilmesi için yapay zekâ araçlarının yardımıyla hazırlanan açık erişimli bir proje. <a href="about/" style="color:var(--mag)">Biz kimiz</a></p>
+  </div>
+  <div class="legal"><span>Yalnızca eğitim amaçlıdır · klinik kullanım için değildir · <a href="terms/" style="color:var(--mag)">Koşullar ve gizlilik</a></span><span>© 2026 Tunca Cem Yıldırım</span></div>
+</footer>
+
+<div id="ios-tip" hidden role="dialog" aria-label="iPhone veya iPad'e yükle" style="position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:12px;background:var(--soft);border:1px solid var(--line);box-shadow:0 8px 30px #0008"><p style="margin:0;flex:1">Yüklemek için Safari'de <b>Paylaş</b>'a, ardından <b>Ana Ekrana Ekle</b>'ye dokunun.</p><button type="button" aria-label="Kapat" style="background:none;border:0;font-size:26px;cursor:pointer">×</button></div>
+
+<script>
+// Slow rotating beams that cross at an isocentre behind the title.
+(() => {
+  const cv = document.getElementById('beams'), ctx = cv.getContext('2d');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W = 0, H = 0, glow = '79,216,255', t0 = performance.now(), raf = 0;
+  const readGlow = () => { glow = getComputedStyle(document.documentElement).getPropertyValue('--glow').trim() || glow; };
+  const size = () => { const r = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); };
+  const draw = now => {
+    const t = (now - t0) / 1000;
+    ctx.clearRect(0, 0, W, H);
+    const cx = W * (W > 900 ? 0.78 : 0.7), cy = H * 0.22, L = Math.hypot(W, H);
+    ctx.globalCompositeOperation = 'lighter';
+    const n = 7;
+    for (let i = 0; i < n; i++) {
+      const a = t * 0.05 + i * Math.PI * 2 / n, w = 26 + 8 * Math.sin(t * 0.3 + i);
+      const sx = cx + Math.cos(a) * L, sy = cy + Math.sin(a) * L;
+      const g = ctx.createLinearGradient(sx, sy, cx, cy);
+      g.addColorStop(0, `rgba(${glow},0)`); g.addColorStop(1, `rgba(${glow},.10)`);
+      const px = -Math.sin(a), py = Math.cos(a);
+      ctx.fillStyle = g; ctx.beginPath();
+      ctx.moveTo(sx + px * w * 3, sy + py * w * 3); ctx.lineTo(sx - px * w * 3, sy - py * w * 3);
+      ctx.lineTo(cx - px * w * .5, cy - py * w * .5); ctx.lineTo(cx + px * w * .5, cy + py * w * .5); ctx.fill();
+    }
+    const r = 140 + 12 * Math.sin(t * 0.8), rg = ctx.createRadialGradient(cx, cy, 0, cx, cy, r);
+    rg.addColorStop(0, `rgba(${glow},.35)`); rg.addColorStop(.4, `rgba(${glow},.08)`); rg.addColorStop(1, `rgba(${glow},0)`);
+    ctx.fillStyle = rg; ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fill();
+    ctx.globalCompositeOperation = 'source-over';
+    if (!still) raf = requestAnimationFrame(draw);
+  };
+  readGlow(); size();
+  new ResizeObserver(() => { size(); if (still) draw(performance.now()); }).observe(cv);
+  addEventListener('themechange', () => { readGlow(); if (still) draw(performance.now()); });
+  document.addEventListener('visibilitychange', () => { if (still) return; cancelAnimationFrame(raf); if (!document.hidden) raf = requestAnimationFrame(draw); });
+  raf = requestAnimationFrame(draw);
+})();
+// Offline support and install button.
+(() => {
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('../sw.js', {scope: '../'}).catch(() => {});
+  const btn = document.getElementById('install'), tip = document.getElementById('ios-tip');
+  if (matchMedia('(display-mode: standalone)').matches || navigator.standalone) return;
+  let deferred = null;
+  addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e; btn.hidden = false; });
+  addEventListener('appinstalled', () => { btn.hidden = true; });
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (ios) btn.hidden = false;
+  btn.addEventListener('click', async () => { if (deferred) { deferred.prompt(); await deferred.userChoice; deferred = null; btn.hidden = true; } else if (ios) tip.hidden = false; });
+  tip.querySelector('button').addEventListener('click', () => { tip.hidden = true; });
+})();
+</script>
+</body>
+</html>

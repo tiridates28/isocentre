@@ -90,3 +90,12 @@ button,input,select{font:inherit;color:inherit}
 @media(max-width:720px){.sup-card{grid-template-columns:auto 1fr}.sup-card .act{grid-column:1/-1}.sup-card .bmc{width:100%;justify-content:center}.sup-card .cup{width:52px;height:52px;align-self:start}}
 
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* language switch */
+.lng{display:inline-flex;align-items:center;border:1px solid #ffffff26;border-radius:999px;padding:2px;font:600 12px var(--mono);letter-spacing:.06em;flex:none}
+.lng a,.lng span{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:28px;padding:0 6px;border-radius:999px;text-decoration:none;color:var(--onbar-mut)}
+.lng span[aria-current]{background:var(--mag);color:var(--mag-ink)}
+.lng a:hover{color:var(--onbar);background:#ffffff12}
+.lng a:focus-visible{outline:2px solid var(--mag);outline-offset:1px}
+@media (max-width:480px){.lng a,.lng span{min-width:26px;height:26px;padding:0 4px}}
+@media (max-width:440px){.top .brand>span:not([class]){display:none}}

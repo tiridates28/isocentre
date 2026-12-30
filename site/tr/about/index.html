@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="cherenkov">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biz kimiz · Isocentre</title>
+<meta name="description" content="Medikal fizik öğrencileri Tunca Cem Yıldırım ve Şevin Ulusoy tarafından kurulan, radyasyon bilimini görerek öğrenmek için bağımsız ve açık erişimli site Isocentre hakkında.">
+<meta name="author" content="Tunca Cem Yıldırım, Şevin Ulusoy">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Isocentre">
+<meta property="og:title" content="Biz kimiz · Isocentre">
+<meta property="og:description" content="Isocentre, radyasyon bilimini görerek öğrenmek için bağımsız ve açık erişimli bir öğrenci projesidir.">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://isocentre.org/tr/about/">
+<link rel="alternate" hreflang="en" href="https://isocentre.org/about/">
+<link rel="alternate" hreflang="tr" href="https://isocentre.org/tr/about/">
+<link rel="alternate" hreflang="x-default" href="https://isocentre.org/about/">
+<meta property="og:url" content="https://isocentre.org/tr/about/">
+<meta property="og:image" content="https://isocentre.org/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#040812">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="../../assets/icons/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../assets/icons/icon-192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/theme.css">
+<script src="../../assets/theme.js"></script>
+<style>
+body{min-height:100vh;display:flex;flex-direction:column}
+main{flex:1;position:relative;isolation:isolate}
+main::before{content:'';position:absolute;inset:0;z-index:-1;height:520px;pointer-events:none;
+  background:linear-gradient(var(--grid) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/40px 40px;
+  -webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,18px)}
+.hero{display:grid;grid-template-columns:1fr auto;gap:24px 48px;align-items:center;padding:clamp(40px,7vh,80px) 0 clamp(24px,4vh,40px)}
+.kicker{font:500 14px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--mag);margin:0 0 14px;display:flex;align-items:center;gap:10px}
+.kicker::before{content:'';width:34px;height:1px;background:var(--mag)}
+.hero h1{font-size:clamp(42px,7vw,80px);font-weight:700;letter-spacing:.05em;text-transform:uppercase;line-height:.95;text-shadow:0 0 38px rgba(var(--glow),.3)}
+.hero h1 span{color:var(--mag)}
+.lede{font-size:clamp(18px,1.7vw,21px);color:var(--mut);max-width:56ch;margin:18px 0 0}
+.mark{width:min(220px,40vw);height:auto}
+.mark .beam{animation:pulse 3.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.45}}
+section.blk{padding:clamp(26px,4vh,40px) 0;border-top:1px solid var(--line)}
+.blk>h2{font-size:clamp(26px,3vw,34px);font-weight:700;letter-spacing:.02em;margin:0 0 6px}
+.blk>.k{font:600 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mag);margin:0 0 6px}
+.blk>p,.person p{max-width:68ch;margin:12px 0 0}
+.mut{color:var(--mut)}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:14px;margin-top:20px}
+.person{display:grid;grid-template-columns:auto 1fr;gap:16px 20px;align-items:start;padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--soft)}
+.avatar.alt{background:var(--c2);color:#fff;box-shadow:0 0 0 6px color-mix(in srgb,var(--c2) 18%,transparent)}
+.small{font-size:14px}
+.avatar{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font:700 26px var(--head);letter-spacing:.04em;color:var(--mag-ink);background:var(--mag);box-shadow:0 0 0 6px rgba(var(--glow),.15),0 0 40px rgba(var(--glow),.25)}
+.person .role{margin-top:4px!important}.person h3{font-size:22px;font-weight:700;letter-spacing:.02em}
+.person .role{font:500 14px var(--mono);color:var(--mut);margin:4px 0 0;letter-spacing:.04em}
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.val{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--soft)}
+.val svg{color:var(--mag)}
+.val h3{font-size:20px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin:12px 0 6px}
+.val p{margin:0;color:var(--mut);font-size:15px}
+.stance{position:relative;margin:0 0 clamp(26px,4vh,40px);padding:24px 26px 24px 30px;border-radius:18px;border:1px solid rgba(var(--glow),.35);overflow:hidden;
+  background:linear-gradient(120deg,rgba(var(--glow),.10),var(--soft) 60%);box-shadow:0 0 40px rgba(var(--glow),.08)}
+.stance::before{content:'';position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--mag);box-shadow:0 0 18px rgba(var(--glow),.6)}
+.stance .sk{font:600 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mag);margin:0}
+.stance h3{font-size:clamp(22px,2.6vw,30px);font-weight:700;letter-spacing:.02em;margin:6px 0 8px}
+.stance p{margin:0;max-width:70ch}
+.stance ul{margin:12px 0 0;padding-left:1.2em;display:grid;gap:5px;color:var(--mut);max-width:70ch}
+.nums{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.nums span{font:500 15px var(--mono);padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--soft)}
+.nums b{color:var(--mag);font-weight:600;font-size:18px}
+.steps{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px;counter-reset:s;max-width:72ch}
+.steps li{position:relative;padding:14px 16px 14px 58px;border:1px solid var(--line);border-radius:12px;background:var(--soft);counter-increment:s}
+.steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:16px;top:14px;font:600 15px var(--mono);color:var(--mag)}
+.steps b{display:block;font-family:var(--head);font-size:17px;letter-spacing:.02em;margin-bottom:2px}
+.steps span{color:var(--mut);font-size:15px}
+.refs{margin:14px 0 0;padding-left:1.2em;max-width:72ch;color:var(--mut)}
+.refs li{margin:4px 0}
+.caution{margin-top:18px;padding:16px 18px;border-radius:12px;border:1px solid var(--line);border-left:4px solid var(--yel);background:var(--warn-bg);max-width:72ch}
+.caution b{color:var(--ink)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btns a{display:inline-flex;align-items:center;min-height:46px;padding:10px 20px;border-radius:10px;font:600 16px var(--head);letter-spacing:.05em;text-transform:uppercase;text-decoration:none}
+.btns .p{background:var(--mag);color:var(--mag-ink)}
+.btns .g{color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.btns .g:hover{box-shadow:inset 0 0 0 1px var(--mag)}
+.ab-ftr{padding:20px max(5vw,18px) calc(26px + env(safe-area-inset-bottom));border-top:1px solid var(--line);font:500 13px var(--mono);color:var(--mut);text-align:center}
+.ab-ftr a{color:var(--mag)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.mark{display:none}.vals{grid-template-columns:1fr}}
+@media(max-width:520px){.person{grid-template-columns:1fr}.avatar{width:72px;height:72px;font-size:26px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../" aria-label="Isocentre ana sayfa">
+    <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="var(--mag)" stroke-width="1.6"/><g fill="var(--mag)"><path d="M10.5 6.474A11 11 0 0 1 21.5 6.474L18.1 12.363A4.2 4.2 0 0 0 13.9 12.363Z"/><path d="M27 16A11 11 0 0 1 21.5 25.526L18.1 19.637A4.2 4.2 0 0 0 20.2 16Z"/><path d="M10.5 25.526A11 11 0 0 1 5 16L11.8 16A4.2 4.2 0 0 0 13.9 19.637Z"/><circle cx="16" cy="16" r="2.4"/></g></svg>
+    <span>Isocentre</span>
+  </a>
+  <div style="margin-left:auto;display:flex;gap:10px;align-items:center">
+    <a class="lnk cur" href="./" aria-current="page">Hakkında</a>
+    <a class="sup-btn" data-support href="../#support" aria-label="Isocentre'ı Buy Me a Coffee üzerinden destekleyin"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z M17 10h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 2.5c-.8 1 .8 2 0 3M12 2.5c-.8 1 .8 2 0 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="long">Destek</span></a>
+    <div data-theme-menu></div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero">
+      <div>
+        <p class="kicker">Isocentre hakkında</p>
+        <h1>Biz <span>kimiz</span></h1>
+        <p class="lede">Isocentre, radyasyon bilimini görerek öğrenmek için bağımsız ve açık erişimli bir yerdir. Kullanımı ücretsizdir, reklam içermez ve kayıt istemez.</p>
+      </div>
+      <svg class="mark" viewBox="0 0 220 220" aria-hidden="true">
+        <g stroke="var(--mag)" stroke-width="10" stroke-linecap="round" opacity=".55">
+          <line class="beam" x1="110" y1="6" x2="110" y2="80"/>
+          <line class="beam" x1="200" y1="58" x2="136" y2="95" style="animation-delay:.7s"/>
+          <line class="beam" x1="200" y1="162" x2="136" y2="125" style="animation-delay:1.4s"/>
+          <line class="beam" x1="110" y1="214" x2="110" y2="140" style="animation-delay:2.1s"/>
+          <line class="beam" x1="20" y1="162" x2="84" y2="125" style="animation-delay:2.8s"/>
+          <line class="beam" x1="20" y1="58" x2="84" y2="95" style="animation-delay:3.4s"/>
+        </g>
+        <circle cx="110" cy="110" r="34" fill="none" stroke="var(--mag)" stroke-width="2"/>
+        <circle cx="110" cy="110" r="9" fill="var(--mag)"/>
+        <path d="M96 110h28M110 96v28" stroke="var(--ink)" stroke-width="1.6"/>
+      </svg>
+    </section>
+
+    <div class="stance" role="note" aria-labelledby="h-stance">
+      <p class="sk">Duruşumuz</p>
+      <h3 id="h-stance">Akademik bilgi satılık değildir</h3>
+      <p>Akademik öğrenimin metalaştırılmasına ve özelleştirilmesine karşıyız. Kuşaklar boyunca ve büyük ölçüde kamu kaynaklarıyla inşa edilen bilimsel bilgi; ödeme duvarlarının, aboneliklerin ya da pahalı kursların ardına kilitlenmemeli, herkese açık olmalıdır.</p>
+      <ul>
+        <li>Isocentre'daki her kurs ücretsizdir ve ücretsiz kalacaktır.</li>
+        <li>Ücretli paket, premium içerik ya da kayıt duvarı yoktur.</li>
+        <li>Reklam yoktur; kişisel veri toplanmaz ve satılmaz.</li>
+        <li>Gönüllü destek yalnızca barındırma masraflarını ve emeğimizi karşılar. Asla erişim satın almaz.</li>
+      </ul>
+    </div>
+
+    <section class="blk" aria-labelledby="h-name">
+      <p class="k">İsim</p>
+      <h2 id="h-name">Her şeyin buluştuğu yer</h2>
+      <p>Radyoterapide izomerkez, cihaz hangi açıya dönerse dönsün tüm ışınların buluştuğu tek noktadır. Isocentre öğrenme için o nokta olmayı amaçlıyor: medikal fizik ile biyofiziğin buluştuğu, farklı geçmişlerden gelen öğrencilerin aynı anlayışa ulaşabildiği yer.</p>
+    </section>
+
+    <section class="blk" aria-labelledby="h-who">
+      <p class="k">Arkasındaki insanlar</p>
+      <h2 id="h-who">Medikal fizik öğrencileri tarafından hazırlandı</h2>
+      <p>Yeditepe Üniversitesi'nde medikal fizik öğrencileriyiz. Isocentre'ı başlattık, çünkü radyasyon fiziği en kolay görülebildiğinde anlaşılıyor: enerjiyi değiştirdiğinizde hareket eden bir derin doz eğrisi, kendi elinizle şekillendirebildiğiniz bir izodoz planı, adım adım takip edebildiğiniz çözümlü bir problem. Bu araçların, ister tek başına ister grupla çalışsın, her öğrenciye ücretsiz ulaşmasını istedik.</p>
+      <div class="people">
+        <div class="person">
+          <div class="avatar" aria-hidden="true">TCY</div>
+          <div>
+            <h3>Tunca Cem Yıldırım</h3>
+            <p class="role">Kurucu · Medikal fizik öğrencisi, Yeditepe Üniversitesi · yakında mezun</p>
+            <!-- Edit to add background or interests. -->
+            <p>Isocentre'ı başlattı; kursları, etkileşimli şekilleri ve sitenin kendisini geliştiriyor.</p>
+          </div>
+        </div>
+        <div class="person">
+          <div class="avatar alt" aria-hidden="true">ŞU</div>
+          <div>
+            <h3>Şevin Ulusoy</h3>
+            <p class="role">Katkıda bulunan · Medikal fizik öğrencisi, Yeditepe Üniversitesi</p>
+            <!-- Edit to describe Şevin's contribution. -->
+            <p>Kurs içeriğine katkıda bulunuyor ve proje büyüdükçe içeriğin gözden geçirilmesine yardım ediyor.</p>
+          </div>
+        </div>
+      </div>
+      <p class="mut small">Isocentre bağımsız bir öğrenci projesidir. Yeditepe Üniversitesi'nin resmî bir kaynağı değildir.</p>
+    </section>
+
+    <section class="blk" aria-labelledby="h-vals">
+      <p class="k">Neyi savunuyoruz</p>
+      <h2 id="h-vals">Bağımsız · Paylaşılan · Açık</h2>
+      <div class="vals">
+        <div class="val">
+          <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="15" cy="15" r="3.5" fill="currentColor"/></svg>
+          <h3>Bağımsız</h3>
+          <p>Hiçbir şirkete, satıcıya ya da kuruma bağlı değil. İçerik yalnızca öğrenmenize yardımcı olacak şekilde seçilir.</p>
+        </div>
+        <div class="val">
+          <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="9" cy="15" r="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="21" cy="15" r="5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          <h3>Paylaşılan</h3>
+          <p>Elden ele dolaşması için hazırlandı: sınıf arkadaşları, çalışma grupları, öğretmenler ve radyasyonu merak eden herkes arasında.</p>
+        </div>
+        <div class="val">
+          <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M5 15h20M15 5v20" stroke="currentColor" stroke-width="2"/><circle cx="15" cy="15" r="12" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/></svg>
+          <h3>Açık</h3>
+          <p>Ödeme duvarı, reklam ve hesap olmadan ücretsiz kullanılır. Yüklendikten sonra çevrimdışı da çalışır.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="blk" aria-labelledby="h-in">
+      <p class="k">Neler bulacaksınız</p>
+      <h2 id="h-in">Canlı modeller üzerine kurulu kurslar</h2>
+      <p><b>Radyoterapi</b> klasik ders kitaplarının sırasını izler: radyoaktif bozunma ve foton etkileşimlerinden dozimetri ve kalibrasyona, tedavi planlama, brakiterapi ve zırhlamaya, oradan IMRT, VMAT ve protonlara. Her modülde etkileşimli bir şekil, temel denklemler, çözümlü örnekler ve açıklamalı cevaplarıyla sorular bulunur.</p>
+      <div class="nums"><span><b>25</b> modül</span><span><b>50</b> çözümlü örnek</span><span><b>76</b> soru</span><span>karma test</span><span>formül sayfası</span></div>
+      <p><b>Radyobiyoloji</b> hazırlanıyor; ardından yeni materyaller, bir iletişim kanalı, yeni diller ve nükleer tıp fiziği gibi kurslar gelecek. <a href="../#next" style="color:var(--mag);font-weight:600">Sırada ne var →</a></p>
+      <div class="btns"><a class="p" href="../radiotherapy/">Radyoterapiyi aç</a><a class="g" href="../">Başa dön</a></div>
+    </section>
+
+    <section class="blk" aria-labelledby="h-how">
+      <p class="k">Nasıl hazırlanıyor</p>
+      <h2 id="h-how">Yapay zekâ araçlarıyla hazırlandı, kaynaklarla kontrol edildi</h2>
+      <p>Isocentre, yapay zekâ araçlarının yardımıyla yazılıp kodlanıyor. Küçük bir öğrenci ekibinin bu ölçekte etkileşimli şekiller, hesaplayıcılar ve örnekler hazırlayabilmesini sağlayan da bu. Her bölüm standart kaynaklarla karşılaştırılarak gözden geçirilir:</p>
+      <ol class="steps">
+        <li><b>Yerleşik kaynaklardan yazıldı</b><span>Konular ve değerler standart radyoterapi fiziği ders kitaplarını ve uluslararası raporları izler.</span></li>
+        <li><b>Hesaplamalar yeniden kontrol edildi</b><span>Her çözümlü örneğin cevabı, yayına girmeden önce bağımsız olarak yeniden hesaplanır.</span></li>
+        <li><b>Bilerek basitleştirildi</b><span>Modeller keşfedilip anlaşılabilecek kadar basit tutuldu. Klinik bir sistemi değil, fiziği gösterirler.</span></li>
+      </ol>
+      <p class="mut">Başlıca kaynaklar arasında Khan'ın <i>The Physics of Radiation Therapy</i> kitabı ile AAPM, IAEA (TRS-398 dahil), ICRU ve NCRP raporları yer alır.</p>
+      <div class="caution"><b>Yalnızca eğitim amaçlıdır, klinik kullanım için değildir.</b> Isocentre bir öğrenme kaynağıdır. Buradaki sayıları, hesaplayıcıları veya şekilleri gerçek hasta tedavisinde asla kullanmayın; her zaman kliniğinizin protokollerine ve yetkin personeline uyun.</div>
+    </section>
+
+    <section class="blk" aria-labelledby="h-priv">
+      <p class="k">Gizliliğiniz</p>
+      <h2 id="h-priv">Kayıt olmanız gerekmez</h2>
+      <p>Kurs ilerlemeniz yalnızca kendi tarayıcınızda saklanır ve hiçbir yere gönderilmez. <a href="../terms/" style="color:var(--mag)">Koşulları ve gizlilik metnini okuyun</a>. Yazı tipleri ve matematik gösterim kütüphanesi, çoğu web sitesinde olduğu gibi Google Fonts ve cdnjs üzerinden yüklenir.</p>
+    </section>
+
+    <section class="blk" id="support" aria-labelledby="sup-h">
+      <div class="sup-card">
+        <div class="cup" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z M17 10h1.5a2.5 2.5 0 0 1 0 5H17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 2.5c-.8 1 .8 2 0 3M12 2.5c-.8 1 .8 2 0 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+        <div>
+          <p class="k">Isocentre'ı destekleyin</p>
+          <h2 id="sup-h">Ücretsiz kalmasına yardım edin</h2>
+          <p>Bir kahve barındırma masraflarını karşılamaya yardım eder ve yeni modüller ile radyobiyoloji kursunu yazmak için zaman kazandırır.</p>
+        </div>
+        <div class="act">
+          <a class="bmc" data-support href="../#support">Bana bir kahve ısmarla <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 4 12" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+          <span class="note">İsteğe bağlı · Buy Me a Coffee açılır</span>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="ab-ftr">Bağımsız · Paylaşılan · Açık · Tunca Cem Yıldırım &amp; Şevin Ulusoy · Yalnızca eğitim amaçlıdır · <a href="../terms/">Koşullar ve gizlilik</a> · © 2026 Tunca Cem Yıldırım</footer>
+<script>if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('../../sw.js', {scope: '../../'}).catch(() => {});</script>
+</body>
+</html>

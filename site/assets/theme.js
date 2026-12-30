@@ -1,9 +1,10 @@
 // Isocentre theme handling. Load in <head> without defer so the saved theme applies before first paint.
 (() => {
+  const TR = (document.documentElement.lang || '').toLowerCase().startsWith('tr');
   const THEMES = [
-    {id: 'cherenkov', name: 'Cherenkov', note: 'Dark, with the blue glow of a reactor pool', bar: '#040812'},
-    {id: 'phantom', name: 'Phantom', note: 'Light, like a water tank and film', bar: '#0b1a2e'},
-    {id: 'hazard', name: 'Hazard', note: 'Lead grey with trefoil yellow', bar: '#0b0a09'}
+    {id: 'cherenkov', name: 'Cherenkov', note: TR ? 'Koyu, reaktör havuzunun mavi ışıltısıyla' : 'Dark, with the blue glow of a reactor pool', bar: '#040812'},
+    {id: 'phantom', name: TR ? 'Fantom' : 'Phantom', note: TR ? 'Açık, su tankı ve film gibi' : 'Light, like a water tank and film', bar: '#0b1a2e'},
+    {id: 'hazard', name: TR ? 'Tehlike' : 'Hazard', note: TR ? 'Kurşun grisi ve radyasyon sarısı' : 'Lead grey with trefoil yellow', bar: '#0b0a09'}
   ];
   const KEY = 'iso-theme';
   const get = () => { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
@@ -17,6 +18,13 @@
   };
   apply(initial);
 
+  // On the two entry pages only, follow a language the visitor picked earlier with the switch.
+  try {
+    const want = localStorage.getItem('iso-lang'), path = location.pathname;
+    if (want === 'tr' && !TR && /^\/(index\.html)?$/.test(path)) location.replace('/tr/');
+    if (want === 'en' && TR && /^\/tr\/(index\.html)?$/.test(path)) location.replace('/');
+  } catch (e) {}
+
   const set = id => {
     apply(id);
     try { localStorage.setItem(KEY, id); } catch (e) {}
@@ -28,13 +36,13 @@
   const build = host => {
     const cur = document.documentElement.dataset.theme;
     if (host.dataset.themeMenu === 'inline') {
-      host.classList.add('thm-inline'); host.setAttribute('role', 'radiogroup'); host.setAttribute('aria-label', 'Theme');
+      host.classList.add('thm-inline'); host.setAttribute('role', 'radiogroup'); host.setAttribute('aria-label', TR ? 'Tema' : 'Theme');
       host.innerHTML = THEMES.map(t => `<button type="button" role="radio" aria-checked="${t.id === cur}" data-t="${t.id}"><span class="sw ${t.id}"></span>${t.name}</button>`).join('');
       host.addEventListener('click', e => { const b = e.target.closest('button[data-t]'); if (b) set(b.dataset.t); });
       return;
     }
     host.classList.add('thm');
-    host.innerHTML = `<button type="button" aria-haspopup="true" aria-expanded="false" aria-label="Change theme">${icon}</button>
+    host.innerHTML = `<button type="button" aria-haspopup="true" aria-expanded="false" aria-label="${TR ? 'Temayı değiştir' : 'Change theme'}">${icon}</button>
       <ul role="menu" hidden>${THEMES.map(t => `<li role="none"><button type="button" role="menuitemradio" aria-checked="${t.id === cur}" data-t="${t.id}"><span class="sw ${t.id}"></span><span><b>${t.name}</b><small>${t.note}</small></span></button></li>`).join('')}</ul>`;
     const btn = host.firstElementChild, menu = host.querySelector('ul');
     const close = () => { menu.hidden = true; btn.setAttribute('aria-expanded', 'false'); };
@@ -52,10 +60,35 @@
   };
   // Support link: change only this line to point every Support button at your page.
   const SUPPORT_URL = 'https://buymeacoffee.com/tcy28';
+  // Language switch (EN | TR), built from the page's <link rel="alternate" hreflang> tags.
+  const LKEY = 'iso-lang';
+  const alts = () => {
+    const m = {};
+    document.querySelectorAll('link[rel=alternate][hreflang]').forEach(l => {
+      const h = l.getAttribute('hreflang'); if (h === 'x-default') return;
+      try { m[h.slice(0, 2)] = new URL(l.href).pathname; } catch (e) {}
+    });
+    return m;
+  };
+  const buildLang = before => {
+    const a = alts(); if (!a.en || !a.tr) return;
+    const cur = TR ? 'tr' : 'en';
+    const nav = document.createElement('nav');
+    nav.className = 'lng'; nav.setAttribute('aria-label', TR ? 'Dil' : 'Language');
+    nav.innerHTML = [['en', 'EN', 'English'], ['tr', 'TR', 'Türkçe']].map(([k, t, full]) =>
+      k === cur ? `<span aria-current="true" title="${full}">${t}</span>` : `<a href="${a[k]}" hreflang="${k}" lang="${k}" title="${full}">${t}</a>`).join('');
+    nav.addEventListener('click', e => {
+      const l = e.target.closest('a[hreflang]'); if (!l) return;
+      try { localStorage.setItem(LKEY, l.getAttribute('hreflang')); } catch (err) {}
+      if (location.hash) { e.preventDefault(); location.href = l.getAttribute('href') + location.hash; }
+    });
+    before.parentNode.insertBefore(nav, before);
+  };
   const init = () => {
+    document.querySelectorAll('[data-theme-menu]:not([data-theme-menu=inline])').forEach(h => buildLang(h));
     document.querySelectorAll('[data-theme-menu]').forEach(build);
     document.querySelectorAll('a[data-support]').forEach(a => { a.href = SUPPORT_URL; a.target = '_blank'; a.rel = 'noopener'; });
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
-  window.IsoTheme = {set, list: THEMES, supportUrl: SUPPORT_URL};
+  window.IsoTheme = {set, list: THEMES, supportUrl: SUPPORT_URL, lang: TR ? 'tr' : 'en'};
 })();
