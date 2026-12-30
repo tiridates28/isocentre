@@ -1,5 +1,5 @@
 // Isocentre offline support. Bump VERSION whenever you change any file so installed copies update.
-const VERSION = 'iso-v20';
+const VERSION = 'iso-v21';
 const LOCAL = [
   './', './index.html', './manifest.webmanifest',
   './assets/theme.css', './assets/theme.js',
@@ -8,7 +8,7 @@ const LOCAL = [
   './radiobiology/', './radiobiology/index.html',
   './about/', './about/index.html',
   './terms/', './terms/index.html',
-  './tr/', './tr/index.html',
+  './tr/', './tr/index.html', './tr/manifest.webmanifest',
   './tr/radiotherapy/', './tr/radiotherapy/index.html', './tr/radiotherapy/content.js', './tr/radiotherapy/formulas.js', './tr/radiotherapy/figs-tr.js', './tr/radiotherapy/examples1.js', './tr/radiotherapy/examples2.js',
   './tr/radiobiology/', './tr/radiobiology/index.html',
   './tr/about/', './tr/about/index.html',

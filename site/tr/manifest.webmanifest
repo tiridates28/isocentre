@@ -1,0 +1,25 @@
+{
+  "name": "Isocentre: radyasyon bilimi öğrenimi",
+  "short_name": "Isocentre",
+  "description": "Medikal fizik öğrencileri için etkileşimli öğrenme: radyoterapi fiziği, ardından radyobiyoloji.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "../",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#040812",
+  "theme_color": "#040812",
+  "lang": "tr",
+  "dir": "ltr",
+  "categories": ["education", "medical"],
+  "icons": [
+    { "src": "../assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "../assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "../assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Radyoterapi kursu", "url": "./radiotherapy/", "icons": [{ "src": "../assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Radyoterapi testi", "url": "./radiotherapy/#quiz", "icons": [{ "src": "../assets/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Formül sayfası", "url": "./radiotherapy/#formulas", "icons": [{ "src": "../assets/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
