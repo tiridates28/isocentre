@@ -12,6 +12,7 @@
 /figs2.js
 
 # Local tools and system files
+/tools/
 /.claude/
 Thumbs.db
 Desktop.ini
