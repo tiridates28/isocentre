@@ -1,7 +1,7 @@
 // Isocentre contact form: sends email / subject / message to /api/contact (a Cloudflare Worker).
 // TURNSTILE_SITEKEY: paste the Turnstile site key here to turn on the spam check (leave '' to skip it).
 (() => {
-  const TURNSTILE_SITEKEY = '';
+  const TURNSTILE_SITEKEY = '0x4AAAAAAHKB39TNhZ7oZRn_';
   const form = document.getElementById('contact-form');
   if (!form) return;
   const TR = (document.documentElement.lang || '').startsWith('tr');
