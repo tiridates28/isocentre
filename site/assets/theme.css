@@ -99,3 +99,4 @@ button,input,select{font:inherit;color:inherit}
 .lng a:focus-visible{outline:2px solid var(--mag);outline-offset:1px}
 @media (max-width:480px){.lng a,.lng span{min-width:26px;height:26px;padding:0 4px}}
 @media (max-width:440px){.top .brand>span:not([class]){display:none}}
+@media (max-width:360px){.top .lnk{padding:10px 3px;font-size:14px;letter-spacing:.02em}.lng a,.lng span{min-width:24px;padding:0 3px}}

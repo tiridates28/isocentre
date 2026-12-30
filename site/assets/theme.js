@@ -42,7 +42,7 @@
       return;
     }
     host.classList.add('thm');
-    host.innerHTML = `<button type="button" aria-haspopup="true" aria-expanded="false" aria-label="${TR ? 'Temayı değiştir' : 'Change theme'}">${icon}</button>
+    host.innerHTML = `<button type="button" aria-haspopup="true" aria-expanded="false" aria-label="${TR ? 'Temayı değiştirin' : 'Change theme'}">${icon}</button>
       <ul role="menu" hidden>${THEMES.map(t => `<li role="none"><button type="button" role="menuitemradio" aria-checked="${t.id === cur}" data-t="${t.id}"><span class="sw ${t.id}"></span><span><b>${t.name}</b><small>${t.note}</small></span></button></li>`).join('')}</ul>`;
     const btn = host.firstElementChild, menu = host.querySelector('ul');
     const close = () => { menu.hidden = true; btn.setAttribute('aria-expanded', 'false'); };

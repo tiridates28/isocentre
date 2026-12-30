@@ -45,7 +45,7 @@ T = {
         'On a Mac with Safari: File \u2192 Add to Dock.'),
    tipmore='Step by step'),
  'tr': dict(k='Uygulama olarak kullanın', h='Isocentre\u2019ı yükleyin', lead='Isocentre\u2019ı ana ekranınıza ekleyin. Ücretsizdir; uygulama mağazası ve hesap gerekmez, yaklaşık on saniye sürer.',
-   perks=['Tam ekran açılır', 'Çevrimdışı çalışır', 'Kendini günceller', 'Hesap gerekmez'], now='Şimdi yükle', yours='Cihazınız',
+   perks=['Tam ekran açılır', 'Çevrimdışı çalışır', 'Kendini günceller', 'Hesap gerekmez'], now='Şimdi yükleyin', yours='Cihazınız',
    ios=('iPhone ve iPad', 'Safari', [f'isocentre.org\u2019u Safari\u2019de açın ve <b>Paylaş</b> {I_SHARE} düğmesine dokunun.', f'Aşağı kaydırın ve <b>Ana Ekrana Ekle</b> {I_ADD} seçeneğine dokunun.', '<b>Ekle</b>\u2019ye dokunun. Isocentre artık kendi simgesinden açılır.'],
         'iPhone\u2019da Chrome kullanıyorsanız Paylaş düğmesi adres çubuğundadır. Ana Ekrana Ekle görünmüyorsa listenin altındaki Eylemleri Düzenle\u2019ye dokunun.'),
    android=('Android', 'Chrome', [f'isocentre.org\u2019u Chrome\u2019da açın ve <b>menüye</b> {I_DOTS} dokunun.', '<b>Uygulamayı yükle</b> (veya Ana ekrana ekle) seçeneğine dokunun.', '<b>Yükle</b>\u2019ye dokunun. Simge diğer uygulamalarınızın yanında görünür.'],
